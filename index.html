@@ -1,0 +1,2384 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHITE CAVE — The Complete Saga (5 Seasons • 40 Parts) &amp; Live Movie Script Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            script: ['"Courier Prime"', 'Courier', 'monospace'],
+          },
+          colors: {
+            void: '#07080f',
+            abyss: '#0d101f',
+            cavern: '#141932',
+            gold: {
+              light: '#f7e3a1',
+              DEFAULT: '#d4af37',
+              dark: '#9e7c1c',
+            },
+            tealGlow: '#2dd4bf',
+            crimsonCrystal: '#e11d48',
+          },
+          boxShadow: {
+            glow: '0 0 32px rgba(212, 175, 55, 0.24)',
+            cave: '0 0 48px rgba(186, 230, 253, 0.25)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #07080f;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .cave-gradient-text {
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 48%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 4px 18px rgba(255, 255, 255, 0.25));
+    }
+    .gold-border-glow {
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 0 28px rgba(212, 175, 55, 0.12), inset 0 0 20px rgba(255, 255, 255, 0.03);
+    }
+    .glass-panel {
+      background: rgba(13, 16, 31, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .script-paper {
+      background: radial-gradient(circle at top center, #13182e 0%, #0b0e1c 100%);
+      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.65);
+    }
+    .script-line-active {
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.18) 0%, rgba(45, 212, 191, 0.1) 100%);
+      border-left: 3px solid #d4af37;
+      box-shadow: 0 4px 20px rgba(212, 175, 55, 0.12);
+    }
+    /* Custom sleek scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07080f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #252c4a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d4af37;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-void">
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toast-banner" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="glass-panel gold-border-glow px-4 py-3 rounded-2xl flex items-center gap-3 text-xs sm:text-sm text-gold-light shadow-2xl">
+      <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+      <span id="toast-message">Action completed</span>
+    </div>
+  </div>
+
+  <!-- Top Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top-hero" class="flex items-center gap-3 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-slate-100 via-sky-200 to-indigo-400 flex items-center justify-center shadow-cave">
+          <svg class="w-5 h-5 text-void" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C7.5 2 4 7.5 4 14c0 3.5 1.8 6.5 4.5 8 .4-3.8 1.8-6.5 3.5-6.5s3.1 2.7 3.5 6.5c2.7-1.5 4.5-4.5 4.5-8 0-6.5-3.5-12-8-12z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-bold tracking-[0.2em] text-sm sm:text-base text-white block leading-none">WHITE CAVE</span>
+          <span class="text-[10px] tracking-[0.22em] text-gold uppercase">Live Script &amp; Cinema</span>
+        </div>
+      </a>
+
+      <!-- Homepage Section Links -->
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold tracking-wider uppercase text-slate-300">
+        <a href="#top-hero" class="hover:text-gold-light transition">Homepage</a>
+        <a href="#seasons-explorer" class="hover:text-gold-light transition">Seasons (5)</a>
+        <a href="#live-script-studio" class="text-gold-light hover:text-white transition flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-tealGlow animate-ping"></span>
+          Live Script Studio
+        </a>
+        <a href="#world-map-section" class="hover:text-gold-light transition">Realm &amp; Cast</a>
+      </nav>
+
+      <!-- Live Search, Global Saga Progress & Watchlist Controls -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <div class="relative hidden sm:block">
+          <input id="global-search-input" type="text" oninput="handleSearch(this.value)" placeholder="Search 40 chapters &amp; scripts..."
+            class="w-44 md:w-56 pl-8 pr-3 py-1.5 rounded-xl bg-white/5 border border-white/15 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-gold transition" />
+          <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+        </div>
+
+        <div class="hidden xl:flex items-center gap-2 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
+          <span class="text-[11px] text-slate-400">Saga</span>
+          <div class="w-16 h-1.5 bg-slate-800 rounded-full overflow-hidden">
+            <div id="global-progress-bar" class="h-full bg-gradient-to-r from-gold-dark via-gold to-gold-light transition-all duration-500" style="width: 0%"></div>
+          </div>
+          <span id="global-progress-text" class="text-[11px] font-semibold text-gold-light">0/40</span>
+        </div>
+
+        <button id="toggle-watchlist-filter" onclick="toggleWatchlistOnly()" class="px-3 py-2 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 border border-white/15 transition flex items-center gap-1.5 shrink-0">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+          </svg>
+          <span>My Watchlist (<span id="watchlist-count">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner Section -->
+  <section id="top-hero" class="relative overflow-hidden border-b border-white/10">
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full object-cover opacity-90"></canvas>
+    <div class="absolute inset-0 bg-gradient-to-t from-void via-void/55 to-void/25"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-void via-void/70 to-transparent"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-22 lg:py-26">
+      <div class="max-w-2xl space-y-5">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold-light text-xs font-semibold tracking-widest uppercase">
+          <span class="w-2 h-2 rounded-full bg-tealGlow animate-ping"></span>
+          The Complete Saga &bull; Interactive Screenplay &amp; Streaming Portal
+        </div>
+
+        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-black tracking-wider cave-gradient-text leading-tight">
+          WHITE CAVE
+        </h1>
+        <p class="font-display text-sm sm:text-lg tracking-[0.24em] text-gold uppercase font-bold">
+          5 Seasons &bull; 40 Epic Chapters &bull; Live Movie Script Studio
+        </p>
+
+        <!-- Metadata Pills -->
+        <div class="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm text-slate-300 pt-1">
+          <span class="px-2.5 py-1 rounded-md bg-white/10 font-semibold text-white">4K UHD</span>
+          <span class="px-2.5 py-1 rounded-md bg-tealGlow/15 border border-tealGlow/40 font-semibold text-tealGlow">40 Full Screenplays</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/10">Voice Table-Read</span>
+          <span>&bull;</span>
+          <span>5 Seasons (8 Parts Each)</span>
+        </div>
+
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+          Beneath the fractured peaks of Aethelgard lies a luminous abyss that chooses its own heirs. Watch the procedural cinema storyboard and follow the <strong class="text-white">live Hollywood screenplay</strong> for all 40 parts starring <strong class="text-gold-light">Elara</strong>, <strong class="text-tealGlow">Kaelen</strong>, and <strong class="text-amber-300">The Matriarch</strong>.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-3">
+          <button id="hero-primary-btn" onclick="openPlayer(1, 1, true)" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-slate-100 via-white to-sky-100 text-void font-bold text-sm sm:text-base shadow-cave hover:scale-[1.02] active:scale-[0.99] transition flex items-center gap-2.5">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <span id="hero-play-label">Watch &amp; Read S1:P1</span>
+          </button>
+
+          <a href="#live-script-studio" class="px-6 py-3.5 rounded-2xl glass-panel gold-border-glow text-gold-light hover:bg-gold/15 font-semibold text-sm sm:text-base transition flex items-center gap-2.5">
+            <svg class="w-5 h-5 text-tealGlow" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            Open Live Script Studio
+          </a>
+
+          <button onclick="openTrailer()" class="px-5 py-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 font-semibold text-sm sm:text-base transition flex items-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+            </svg>
+            Watch Saga Trailer
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16">
+
+    <!-- 5-Panel Anthology Poster Strip -->
+    <section id="poster-strip-section" aria-label="Five Season Anthology Poster" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold tracking-[0.25em] text-gold uppercase">The Complete Anthology</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-wider text-white mt-1">FIVE ERAS OF THE WHITE CAVE</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400">Select any poster panel to load its 8 chapters &amp; live movie scripts</p>
+      </div>
+
+      <div id="poster-strip-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <!-- 5 Vertical Poster Panels injected via JS -->
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- LIVE INTERACTIVE MOVIE SCRIPT & SCREENPLAY STUDIO (ON HOMEPAGE)       -->
+    <!-- ===================================================================== -->
+    <section id="live-script-studio" aria-label="Live Movie Script Studio" class="space-y-5 scroll-mt-20">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold tracking-[0.25em] text-tealGlow uppercase">
+            <span class="w-2 h-2 rounded-full bg-tealGlow animate-ping"></span>
+            Live Screenplay Teleprompter &amp; Director&rsquo;s Table-Read
+          </div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-wider text-white mt-1">
+            LIVE MOVIE SCRIPT STUDIO
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-xl">
+          Follow the complete screenplay for any of the 40 chapters in real time—complete with live auto-scrolling teleprompter, Web Speech voice table-read, live script editing, and instant digital export.
+        </p>
+      </div>
+
+      <!-- Studio Outer Frame -->
+      <div class="rounded-3xl overflow-hidden gold-border-glow bg-abyss shadow-2xl">
+        <!-- Studio Top Control Bar -->
+        <div class="p-4 sm:p-5 bg-cavern/80 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
+          <!-- Season & Part Selectors -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <select id="script-season-select" onchange="onScriptSelectorChange()" aria-label="Select Script Season"
+              class="px-3.5 py-2 rounded-xl bg-void border border-gold/40 text-xs sm:text-sm font-semibold text-gold-light focus:outline-none focus:border-gold">
+              <!-- Populated via JS -->
+            </select>
+            <select id="script-part-select" onchange="onScriptSelectorChange()" aria-label="Select Script Part"
+              class="px-3.5 py-2 rounded-xl bg-void border border-white/15 text-xs sm:text-sm font-semibold text-white focus:outline-none focus:border-gold">
+              <!-- Populated via JS -->
+            </select>
+            <button onclick="openCurrentScriptInCinema()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-sky-200 transition flex items-center gap-1.5">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              Sync with Cinema Player
+            </button>
+          </div>
+
+          <!-- Table-Read Playback & Export Controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="studio-play-btn" onclick="toggleScriptPlayback()" class="px-4 py-2 rounded-xl bg-gradient-to-r from-gold to-gold-light text-void font-bold text-xs sm:text-sm shadow-glow hover:opacity-95 transition flex items-center gap-2">
+              <svg id="studio-play-icon" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              <span id="studio-play-label">Play Live Script</span>
+            </button>
+
+            <button id="studio-voice-btn" onclick="toggleVoiceActing()" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-slate-300 transition flex items-center gap-1.5" title="Toggle Web Speech Voice Table-Read">
+              <svg class="w-4 h-4 text-tealGlow" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+              </svg>
+              <span id="studio-voice-label">Voice: OFF</span>
+            </button>
+
+            <button id="studio-speed-btn" onclick="cycleScriptSpeed()" class="px-2.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono font-bold text-gold-light transition" title="Reading Speed">
+              1.0x
+            </button>
+
+            <button onclick="downloadCurrentScript()" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-slate-200 transition flex items-center gap-1.5" title="Export Digital Screenplay (.fountain)">
+              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+              </svg>
+              <span>Export .fountain</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Studio Split Body: Live Visual Preview + Hollywood Screenplay Reader -->
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Column: Live Scene Monitor & Director's Line Adder -->
+          <div class="lg:col-span-4 p-5 bg-void/80 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-[11px] uppercase tracking-widest">
+                <span class="text-tealGlow font-bold flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-tealGlow animate-pulse"></span>
+                  Live Scene Monitor
+                </span>
+                <span id="studio-scene-counter" class="text-slate-400 font-mono">SCENE 1 / 6</span>
+              </div>
+
+              <div class="relative aspect-video rounded-2xl overflow-hidden border border-white/15 bg-abyss shadow-lg">
+                <canvas id="studio-monitor-canvas" width="480" height="270" class="w-full h-full object-cover"></canvas>
+                <div class="absolute inset-0 bg-gradient-to-t from-void via-transparent to-transparent"></div>
+                <div class="absolute bottom-2.5 left-3 right-3">
+                  <span id="studio-monitor-heading" class="font-script text-[11px] font-bold text-gold-light uppercase block truncate">
+                    INT. THE ALABASTER CATHEDRAL - NIGHT
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 space-y-1.5">
+                <span class="text-[10px] font-bold tracking-widest text-gold uppercase block">Current Active Beat</span>
+                <p id="studio-active-beat-preview" class="font-script text-xs text-slate-200 leading-relaxed">
+                  Click &ldquo;Play Live Script&rdquo; or click any line on the right to begin live screenplay playback.
+                </p>
+              </div>
+            </div>
+
+            <!-- Live Script Writer / Append Dialogue Box -->
+            <form onsubmit="addCustomScriptLine(event)" class="p-3.5 rounded-2xl bg-cavern/60 border border-gold/25 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-bold tracking-wider text-gold-light uppercase">Live Script Co-Writer</span>
+                <span class="text-[10px] text-slate-400">Append Beat</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <select id="new-line-type" class="px-2.5 py-1.5 rounded-lg bg-void border border-white/15 text-xs text-slate-200 focus:outline-none focus:border-gold">
+                  <option value="dialogue">Dialogue</option>
+                  <option value="action">Action / Camera</option>
+                  <option value="heading">Scene Heading</option>
+                </select>
+                <input id="new-line-character" type="text" value="ELARA" placeholder="Character (e.g. ELARA)"
+                  class="px-2.5 py-1.5 rounded-lg bg-void border border-white/15 text-xs text-white uppercase font-script focus:outline-none focus:border-gold" />
+              </div>
+              <input id="new-line-text" type="text" required placeholder="Write new dialogue or stage direction..."
+                class="w-full px-3 py-2 rounded-lg bg-void border border-white/15 text-xs text-white font-script placeholder-slate-500 focus:outline-none focus:border-gold" />
+              <button type="submit" class="w-full py-2 rounded-xl bg-tealGlow/20 hover:bg-tealGlow/30 border border-tealGlow/40 text-tealGlow font-bold text-xs transition">
+                + Insert Into Live Screenplay
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Interactive Hollywood Screenplay Sheet -->
+          <div class="lg:col-span-8 script-paper flex flex-col">
+            <!-- Screenplay Title Header -->
+            <div class="px-6 py-4 border-b border-white/10 flex flex-wrap items-center justify-between gap-2 bg-void/40">
+              <div>
+                <span id="script-doc-meta" class="font-script text-[11px] text-gold uppercase tracking-widest block">
+                  WHITE CAVE &bull; SEASON 1, PART 1 &bull; SHOOTING DRAFT
+                </span>
+                <h3 id="script-doc-title" class="font-display text-lg sm:text-xl font-bold text-white">
+                  &ldquo;THE WHISPERING ALABASTER&rdquo;
+                </h3>
+              </div>
+              <span class="font-script text-[11px] text-slate-400">Click any line to jump &bull; Double-click text to edit live</span>
+            </div>
+
+            <!-- Scrollable Screenplay Lines Container -->
+            <div id="studio-script-scroll" class="p-5 sm:p-8 max-h-[520px] overflow-y-auto space-y-4 font-script text-xs sm:text-sm leading-relaxed">
+              <!-- Screenplay beats injected dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Season Selector Tabs & Episode Explorer -->
+    <div id="seasons-explorer" class="space-y-10 scroll-mt-20">
+      <section aria-label="Season Navigation" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold tracking-wider text-white">ALL 5 SEASONS &bull; 40 EPISODES</h2>
+            <p class="text-xs sm:text-sm text-slate-400">Watch any chapter or jump directly into its live movie script.</p>
+          </div>
+          <div id="watchlist-filter-banner" class="hidden items-center gap-2 text-xs bg-gold/15 text-gold-light border border-gold/30 px-3 py-1.5 rounded-xl">
+            <span id="filter-banner-text">Showing Saved Watchlist Episodes</span>
+            <button onclick="resetFilters()" class="underline font-bold ml-1">Show All</button>
+          </div>
+        </div>
+
+        <div id="season-tabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </section>
+
+      <!-- Active Season Showcase Banner -->
+      <section id="season-showcase" class="relative rounded-3xl overflow-hidden gold-border-glow bg-abyss shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-5 relative min-h-[260px] sm:min-h-[320px] bg-void">
+            <canvas id="season-canvas" class="w-full h-full object-cover"></canvas>
+            <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-transparent via-abyss/40 to-abyss"></div>
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-void/80 border border-gold/40 text-gold-light text-xs font-display tracking-widest uppercase">
+              Season <span id="showcase-season-num">1</span> Poster Art
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="showcase-subtitle" class="text-xs font-bold tracking-[0.25em] text-gold uppercase">SEASON 1 &bull; 8 PARTS</span>
+                <span id="showcase-lead" class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-sky-200">Lead: &lsquo;ELARA&rsquo;</span>
+              </div>
+
+              <h3 id="showcase-title" class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-wide">
+                THE AWAKENING
+              </h3>
+
+              <p id="showcase-synopsis" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                When a seismic tremor fractures the glacier above Oakhaven, young archivist Elara discovers the luminous threshold of the White Cave. Guided by a sentient shard of alabaster light, she must descend into the echoing abyss before the surface world collapses.
+              </p>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-6 text-xs text-slate-400">
+                <div>
+                  <span class="block text-slate-500 uppercase tracking-wider text-[10px]">Chapters</span>
+                  <span class="text-white font-semibold">8 Full Parts</span>
+                </div>
+                <div>
+                  <span class="block text-slate-500 uppercase tracking-wider text-[10px]">Screenplays</span>
+                  <span class="text-tealGlow font-semibold">8 Live Scripts</span>
+                </div>
+                <div>
+                  <span class="block text-slate-500 uppercase tracking-wider text-[10px]">Completed</span>
+                  <span id="showcase-watched-count" class="text-gold-light font-semibold">0 / 8 Watched</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button id="showcase-script-btn" onclick="loadSeasonIntoScriptStudio(1)" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-gold-light font-semibold text-xs sm:text-sm transition">
+                  Read Season Script
+                </button>
+                <button id="showcase-play-btn" onclick="openPlayer(1, 1, true)" class="px-5 py-2.5 rounded-xl bg-gold hover:bg-gold-light text-void font-bold text-xs sm:text-sm transition flex items-center gap-2 shadow-glow">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  Watch &amp; Sync Script
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Episodes Grid (8 Parts per Season) -->
+      <section aria-label="Episodes List" class="space-y-5">
+        <div class="flex items-center justify-between">
+          <h3 id="episodes-section-heading" class="font-display text-lg sm:text-xl font-bold tracking-wider text-white">
+            SEASON 1: THE AWAKENING — ALL 8 PARTS
+          </h3>
+          <span class="text-xs text-slate-400">Launch Cinema + Live Script or jump straight to the Screenplay</span>
+        </div>
+
+        <div id="episodes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Episode cards injected dynamically -->
+        </div>
+      </section>
+    </div>
+
+    <!-- Interactive Subterranean Realm World Map -->
+    <section id="world-map-section" aria-label="Interactive Subterranean Realm Map" class="space-y-5 scroll-mt-20">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold tracking-[0.25em] text-tealGlow uppercase">Cartography of Aethelgard</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-wider text-white mt-1">INTERACTIVE SUBTERRANEAN REALM MAP</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400">Select any glowing landmark beacon to inspect its lore and launch its chapter</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden gold-border-glow bg-abyss shadow-2xl">
+        <div class="lg:col-span-7 relative min-h-[340px] sm:min-h-[400px] bg-void">
+          <canvas id="world-map-canvas" class="w-full h-full block"></canvas>
+          <div id="map-hotspots-layer" class="absolute inset-0"></div>
+        </div>
+        <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-abyss/95 border-t lg:border-t-0 lg:border-l border-white/10 space-y-5">
+          <div class="space-y-3">
+            <span id="map-region-badge" class="inline-block px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold-light text-[11px] font-bold tracking-widest uppercase">
+              Depth: 400 Fathoms &bull; Season 1
+            </span>
+            <h3 id="map-region-title" class="font-display text-2xl font-bold text-white">
+              The Alabaster Cathedral
+            </h3>
+            <p id="map-region-desc" class="text-sm text-slate-300 leading-relaxed">
+              Carved into living white quartz beneath the frozen glacier of Oakhaven, this luminous archway sings with harmonic resonance whenever an heir of the First Dawn crosses its threshold.
+            </p>
+            <div class="pt-2 grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <span class="text-slate-400 block">Dominant Element</span>
+                <span id="map-region-element" class="font-semibold text-sky-300 mt-0.5 block">Pure Alabaster Light</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white/5 border border-white/10">
+                <span class="text-slate-400 block">Key Guardian</span>
+                <span id="map-region-guardian" class="font-semibold text-gold-light mt-0.5 block">Elara of Oakhaven</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <button id="map-launch-btn" onclick="openPlayer(1, 1, true)" class="flex-1 py-3 px-4 rounded-xl bg-gold hover:bg-gold-light text-void font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-glow">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              <span id="map-launch-label">Watch Landmark (S1:P1)</span>
+            </button>
+            <button id="map-script-btn" onclick="jumpToScript(1, 1)" class="py-3 px-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-gold-light font-bold text-xs sm:text-sm transition">
+              Read Script
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Characters & Lore Spotlight Cards -->
+    <section id="cast-lore-section" aria-label="Cast and Lore Spotlight" class="space-y-5 scroll-mt-20">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold tracking-[0.25em] text-gold uppercase">Dramatis Personae &amp; Relics</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-wider text-white mt-1">MAIN CHARACTERS &amp; LORE SPOTLIGHT</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400">The legends who shaped all forty chapters of the White Cave</p>
+      </div>
+
+      <div id="cast-lore-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-abyss/80 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-3">
+        <span class="font-display font-bold tracking-[0.2em] text-white">WHITE CAVE</span>
+        <span>&bull;</span>
+        <span>The Complete Saga: 5 Seasons &bull; 40 Chapters &bull; Live Interactive Screenplays</span>
+      </div>
+      <div class="text-slate-500">
+        A Cinematic Event &bull; Experience All 40 Chapters &amp; Shooting Scripts
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- FULLSCREEN CINEMA + LIVE SCRIPT SYNC MODAL                              -->
+  <!-- ======================================================================= -->
+  <div id="player-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-xl p-2 sm:p-5">
+    <div class="relative w-full max-w-6xl rounded-3xl overflow-hidden gold-border-glow bg-abyss shadow-2xl flex flex-col max-h-[94vh]">
+      <!-- Modal Top Bar -->
+      <div class="px-4 sm:px-6 py-3.5 bg-void/95 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-3">
+          <span id="player-badge" class="px-2.5 py-1 rounded-md bg-gold/20 border border-gold/40 text-gold-light text-xs font-bold tracking-wider uppercase">
+            S1 : PART 1
+          </span>
+          <h4 id="player-title" class="font-display text-sm sm:text-lg font-bold text-white truncate max-w-[200px] sm:max-w-md">
+            The Whispering Alabaster
+          </h4>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Split-Screen Live Script Sync Toggle -->
+          <button id="modal-script-sync-btn" onclick="toggleModalScriptSync()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-tealGlow/20 border border-tealGlow/50 text-tealGlow transition flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            <span id="modal-sync-label">Live Script: ON</span>
+          </button>
+
+          <!-- Ambient Synth Sound Toggle -->
+          <button id="audio-toggle-btn" onclick="toggleAmbientAudio()" class="px-3 py-1.5 rounded-xl text-xs font-medium bg-white/5 hover:bg-white/10 border border-white/15 text-slate-300 transition flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+            </svg>
+            <span id="audio-status-text">Cave Synth: OFF</span>
+          </button>
+
+          <button onclick="closePlayer()" aria-label="Close Player" class="p-2 rounded-xl bg-white/5 hover:bg-rose-500/20 hover:text-rose-300 border border-white/10 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Split-Screen Body: Animated Canvas + Synchronized Live Movie Script -->
+      <div id="modal-split-grid" class="grid grid-cols-1 lg:grid-cols-12 flex-1 overflow-hidden">
+        <!-- Procedural Animated Storyboard Canvas -->
+        <div id="modal-canvas-col" class="lg:col-span-7 relative aspect-video lg:aspect-auto min-h-[260px] sm:min-h-[380px] bg-void overflow-hidden">
+          <canvas id="player-canvas" class="w-full h-full block"></canvas>
+
+          <!-- Cinematic Subtitle & Narration Overlay -->
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/65 to-transparent p-5 sm:p-7 flex flex-col justify-end space-y-2">
+            <div class="flex items-center justify-between text-xs text-gold-light font-semibold tracking-wider uppercase">
+              <span id="player-scene-label">SCENE 1 &bull; INT. THE ALABASTER CATHEDRAL</span>
+              <span id="player-timer">00:00 / 00:45</span>
+            </div>
+            <p id="player-narration" class="text-white text-sm sm:text-base font-medium leading-relaxed max-w-2xl drop-shadow">
+              "The cavern does not reflect the torchlight... it remembers the first dawn."
+            </p>
+            <div class="w-full h-1.5 bg-white/15 rounded-full overflow-hidden cursor-pointer" onclick="seekPlayer(event)">
+              <div id="player-progress-bar" class="h-full bg-gradient-to-r from-gold to-gold-light transition-all duration-150" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Synchronized Live Screenplay Column inside Cinema Modal -->
+        <div id="modal-script-col" class="lg:col-span-5 border-t lg:border-t-0 lg:border-l border-white/10 script-paper flex flex-col max-h-[300px] lg:max-h-[460px]">
+          <div class="px-4 py-2.5 bg-void/70 border-b border-white/10 flex items-center justify-between">
+            <span class="font-script text-[11px] font-bold text-tealGlow uppercase tracking-wider flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-tealGlow animate-ping"></span>
+              Synced Shooting Script
+            </span>
+            <button onclick="openScriptInMainStudioFromModal()" class="text-[11px] text-gold-light hover:underline">
+              Open Full Editor &rarr;
+            </button>
+          </div>
+          <div id="modal-script-scroll" class="p-4 overflow-y-auto space-y-3 font-script text-xs leading-relaxed">
+            <!-- Synced screenplay beats injected here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Player Controls Bar -->
+      <div class="px-4 sm:px-6 py-3.5 bg-cavern/90 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <button id="play-pause-btn" onclick="togglePlayPause()" class="px-4 py-2 rounded-xl bg-white text-void font-bold text-xs sm:text-sm flex items-center gap-2 hover:bg-slate-200 transition">
+            <svg id="play-pause-icon" class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            <span id="play-pause-label">Pause</span>
+          </button>
+
+          <button id="modal-watched-btn" onclick="toggleWatchedFromPlayer()" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-tealGlow transition">
+            &#10003; Mark Watched
+          </button>
+
+          <button id="modal-watchlist-btn" onclick="toggleWatchlistFromPlayer()" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-gold-light transition">
+            + My List
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button id="prev-ep-btn" onclick="navigateEpisode(-1)" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-medium disabled:opacity-40 transition">
+            &larr; Prev Part
+          </button>
+          <button id="next-ep-btn" onclick="navigateEpisode(1)" class="px-3.5 py-2 rounded-xl bg-gold hover:bg-gold-light text-void font-bold text-xs disabled:opacity-40 transition">
+            Next Part &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE LORE DATABASE: 5 SEASONS x 8 PARTS (40 TOTAL CHAPTERS)
+    // =========================================================================
+    const SAGA_DATA = [
+      {
+        season: 1,
+        title: "The Awakening",
+        character: "ELARA",
+        themeColor: "#bae6fd",
+        accentHex: "#7dd3fc",
+        synopsis: "When a seismic tremor fractures the glacier above Oakhaven, young archivist Elara discovers the luminous threshold of the White Cave. Guided by a sentient shard of alabaster light, she must descend into the echoing abyss before the surface world collapses.",
+        episodes: [
+          { part: 1, title: "The Whispering Alabaster", runtime: "54m", summary: "A midnight quake splits the northern glacier, revealing a towering cavern of pure white quartz that hums with Elara's heartbeat." },
+          { part: 2, title: "Lantern of the First Dawn", runtime: "51m", summary: "Elara bonds with a floating golden spark inside the upper sanctum, unlocking ancient murals carved before human memory." },
+          { part: 3, title: "Echoes Beneath Oakhaven", runtime: "49m", summary: "Town elders seal the surface shaft, trapping Elara inside as bioluminescent rivers awaken beneath her boots." },
+          { part: 4, title: "The Sunken Observatory", runtime: "56m", summary: "Navigating mirror-still subterranean lakes, Elara uncovers an astrolabe charting stars invisible from the surface sky." },
+          { part: 5, title: "Voice in the Quartz", runtime: "52m", summary: "The cavern speaks in harmonic chimes, warning that an ancient seal holding back the Shadows Deep is fracturing." },
+          { part: 6, title: "Bridge of Pale Glass", runtime: "58m", summary: "Pursued by collapsing ice-spires, Elara crosses a translucent chasm suspended over a bottomless turquoise void." },
+          { part: 7, title: "The Herald's Trial", runtime: "55m", summary: "To claim the Heart-Crystal, Elara must face spectral illusions of her past and accept her mantle as Keeper." },
+          { part: 8, title: "Threshold of Light", runtime: "64m", summary: "Season Finale: Elara ignites the Great Alabaster Spire, illuminating the underworld and awakening a distant warrior in the deep." }
+        ]
+      },
+      {
+        season: 2,
+        title: "Shadows Deep",
+        character: "KAELEN",
+        themeColor: "#2dd4bf",
+        accentHex: "#14b8a6",
+        synopsis: "Far below the Alabaster Spire lies the bioluminescent jungle of the Deep Trench. Exiled cavern-ranger Kaelen wields a storm-forged aether-lance against titanic leviathans and tentacled abyssal horrors rising toward Elara's beacon.",
+        episodes: [
+          { part: 1, title: "The Emerald Abyss", runtime: "55m", summary: "Kaelen patrols the phosphorescent fungal forests, tracking strange tremors triggered by Elara's awakening above." },
+          { part: 2, title: "Spear of Blue Fire", runtime: "50m", summary: "Ambushed by shadow-stalkers, Kaelen reforges his broken pike with living lightning-moss from the Trench floor." },
+          { part: 3, title: "Tides of Loch Umbra", runtime: "53m", summary: "A subterranean tsunami floods the lower outposts; Kaelen rescues stranded miners aboard a bone-hulled skiff." },
+          { part: 4, title: "The Leviathan's Wake", runtime: "57m", summary: "Colossal tentacled beasts emerge from the black vents, forcing Kaelen into a desperate ambush in the crystal kelp." },
+          { part: 5, title: "Two Flames Meet", runtime: "54m", summary: "Descending from the upper caves, Elara rescues Kaelen from a collapsing spore-cavern, uniting their quests." },
+          { part: 6, title: "Citadel of Spores", runtime: "52m", summary: "Elara and Kaelen infiltrate a hive of mind-weaving fungi to recover the stolen map of the Deep Gate." },
+          { part: 7, title: "Blood on the Obsidian", runtime: "59m", summary: "Betrayed by a mercenary guild, Kaelen holds a narrow obsidian causeway alone against a swarm of abyssal drakes." },
+          { part: 8, title: "Heart of the Trench", runtime: "65m", summary: "Season Finale: Sealing the abyssal rift with combined light and lightning, the duo unwittingly awakens the Matriarch's armada." }
+        ]
+      },
+      {
+        season: 3,
+        title: "The Crystal War",
+        character: "The Matriarch",
+        themeColor: "#fbbf24",
+        accentHex: "#f59e0b",
+        synopsis: "Commanding legions of armored spearmen and winged cavern dragons, The Matriarch marches across the Great White Valley to seize the Cave's primordial core. Kingdoms clash beneath a blinding subterranean sun.",
+        episodes: [
+          { part: 1, title: "Banners of Ash & Gold", runtime: "56m", summary: "The Matriarch unveils her dragon-forged army at the edge of the Great White Valley, demanding unconditional surrender." },
+          { part: 2, title: "The Dragon's Roost", runtime: "53m", summary: "Kaelen scales the volcanic chimneys to sabotage the Matriarch's aerial vanguard before dawn." },
+          { part: 3, title: "Council of the Broken Crown", runtime: "51m", summary: "Elara rallies fractured subterranean clans, forging an fragile alliance inside the Hall of Echoes." },
+          { part: 4, title: "Siege of the Prism Gate", runtime: "61m", summary: "Ten thousand soldiers clash beneath raining crystal shards as winged wyverns dive upon the defending ramparts." },
+          { part: 5, title: "Wings Over the Chasm", runtime: "55m", summary: "Atop a harnessed storm-drake, Kaelen duels the Matriarch's champion mid-air above a sea of molten quartz." },
+          { part: 6, title: "The Matriarch's Grief", runtime: "54m", summary: "Flashbacks reveal the Matriarch wages war to save her dying surface homeland using the White Cave's life-force." },
+          { part: 7, title: "Shattered Sanctuary", runtime: "58m", summary: "The Matriarch breaches the inner sanctum, fracturing the Central Pillar and unleashing raw cosmic gravity." },
+          { part: 8, title: "The truce of White Fire", runtime: "68m", summary: "Season Finale: Facing mutual annihilation, Elara and the Matriarch join hands to stabilize the bleeding crystal core." }
+        ]
+      },
+      {
+        season: 4,
+        title: "Ascension",
+        character: "ELARA & KAELEN",
+        themeColor: "#c084fc",
+        accentHex: "#a855f7",
+        synopsis: "Stabilizing the core unlocks the Celestial Vault—an ancient cosmic mechanism built by the Architects of the world. Elara and Kaelen must align the seven planetary spheres before a celestial convergence tears the planet apart.",
+        episodes: [
+          { part: 1, title: "The Celestial Astrolabe", runtime: "55m", summary: "Behind the healed White Spire, a colossal brass-and-starlight observatory rotates to life after ten millennia." },
+          { part: 2, title: "Cartographers of Starlight", runtime: "52m", summary: "Elara deciphers holographic constellations showing the White Cave is an anchor tether between worlds." },
+          { part: 3, title: "Gravity's Rebuke", runtime: "54m", summary: "Zero-gravity anomalies sweep the caverns; Kaelen leads a rescue mission across floating islands of white marble." },
+          { part: 4, title: "The Seven Spheres", runtime: "57m", summary: "Each sphere requires a memory sacrifice; Elara and Kaelen enter shared dreamscapes to unlock the third ring." },
+          { part: 5, title: "Architects of Dust", runtime: "53m", summary: "An immortal automaton guardian tests Kaelen's loyalty and Elara's wisdom in the Hall of Mirrors." },
+          { part: 6, title: "Eclipse of the Deep", runtime: "56m", summary: "As the planetary alignment begins, molten tides rise across every cavern level, threatening the refugees." },
+          { part: 7, title: "The Orb of Worlds", runtime: "60m", summary: "Standing before the cosmic projection, Elara channels the entire White Cave's energy through her outstretched hand." },
+          { part: 8, title: "Beyond the Veil", runtime: "66m", summary: "Season Finale: The White Cave ascends into a living conduit of starlight, transforming the abyss into a paradise." }
+        ]
+      },
+      {
+        season: 5,
+        title: "Eternity",
+        character: "ELARA",
+        themeColor: "#f8fafc",
+        accentHex: "#e2e8f0",
+        synopsis: "Centuries of peace have birthed a gleaming subterranean civilization beneath the eternal white sky-portal. As a new generation looks toward the stars, Elara must make one final choice to preserve the light forever.",
+        episodes: [
+          { part: 1, title: "City of Eternal Dawn", runtime: "56m", summary: "Golden towers and luminous canals flourish beneath the cavern's radiant sky, watched over by an ageless Elara." },
+          { part: 2, title: "The New Apprentices", runtime: "51m", summary: "Young sky-sailors discover an uncharted tunnel leading beyond the outer rim of the White Cave." },
+          { part: 3, title: "Fading Echoes", runtime: "54m", summary: "The great sky-portal begins to dim as the ancient crystal core approaches the end of its millennial cycle." },
+          { part: 4, title: "Pilgrimage to Oakhaven", runtime: "55m", summary: "Elara returns to the surface world for the first time in decades, finding a healed earth thriving in harmony." },
+          { part: 5, title: "The Keeper's Burden", runtime: "53m", summary: "Kaelen's descendants urge Elara to pass the mantle, yet only a soul bound to the First Dawn can ignite the rebirth." },
+          { part: 6, title: "Lanterns on the Water", runtime: "57m", summary: "Millions of citizens float golden lanterns across the subterranean sea in a moving vigil for the White Cave." },
+          { part: 7, title: "The Final Ascent", runtime: "61m", summary: "Elara climbs the spiral steps of the upper cliff overlooking the golden city, preparing to merge with the eternal light." },
+          { part: 8, title: "Eternity", runtime: "72m", summary: "Series Finale: Elara becomes one with the White Cave, igniting an everlasting dawn across both surface and deep." }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. PROCEDURAL HOLLYWOOD SCREENPLAY GENERATOR FOR ALL 40 CHAPTERS
+    // =========================================================================
+    const scriptStore = {}; // Caches and stores user edits per "S-P" key
+
+    function getScriptBeats(seasonNum, partNum) {
+      const key = `${seasonNum}-${partNum}`;
+      if (scriptStore[key]) return scriptStore[key];
+
+      const s = SAGA_DATA[seasonNum - 1];
+      const ep = s.episodes[partNum - 1];
+
+      // Tailor dramatic cast & locations per season while weaving episode-specific summary & title
+      const seasonProfiles = {
+        1: {
+          locA: "INT. GLACIER ARCHIVE - OAKHAVEN - NIGHT",
+          locB: "INT. THE ALABASTER CATHEDRAL - CONTINUOUS",
+          locC: "EXT. SUBTERRANEAN MIRROR LAKE - TIMELESS",
+          leadA: "ELARA",
+          leadB: "ELDER VAELEN",
+          antagonist: "THE CAVERN VOICE",
+          prop: "a floating shard of golden alabaster light",
+          quoteA: "The cavern does not reflect our lanterns... it remembers the first dawn of the world.",
+          quoteB: "Step away from the fracture, Elara! What sleeps beneath the ice was sealed for a reason.",
+          quoteC: "Hear the quartz sing. Every crystal vein leads toward the Spire."
+        },
+        2: {
+          locA: "INT. BIOLUMINESCENT SPORE FOREST - DEEP TRENCH",
+          locB: "EXT. SHORES OF LOCH UMBRA - NIGHT",
+          locC: "INT. OBSIDIAN CAUSEWAY - ABYSSAL RIFT",
+          leadA: "KAELEN",
+          leadB: "ELARA",
+          antagonist: "ABYSSAL LEVIATHAN",
+          prop: "his storm-forged aether-lance crackling with cyan fire",
+          quoteA: "Keep your boots off the dark moss. When the spores turn crimson, the Leviathans are hunting.",
+          quoteB: "Your blue lightning answered my beacon from three thousand fathoms above, Kaelen.",
+          quoteC: "Hold the line! If the Trench gate breaks, the Shadows Deep will swallow Oakhaven whole."
+        },
+        3: {
+          locA: "EXT. GREAT WHITE VALLEY - WAR CAMP - DAWN",
+          locB: "INT. RAMPARTS OF THE PRISM GATE - DAY",
+          locC: "INT. SANCTUM OF THE CENTRAL PILLAR - CLIMAX",
+          leadA: "THE MATRIARCH",
+          leadB: "KAELEN",
+          antagonist: "ELARA",
+          prop: "her dragon-bone scepter glowing with amber magma",
+          quoteA: "Sound the war-horns! My surface homeland withers in frost while this cave hoards eternal warmth.",
+          quoteB: "Ten thousand spears on the marble bridge—and dragon-riders descending from the upper vents!",
+          quoteC: "Strike the pillar and we both perish, Matriarch. Share the light, and both realms survive."
+        },
+        4: {
+          locA: "INT. THE CELESTIAL ASTROLABE - STARLIGHT VAULT",
+          locB: "EXT. FLOATING MARBLE ISLANDS - ZERO GRAVITY",
+          locC: "INT. CHAMBER OF THE ORB OF WORLDS - NIGHT",
+          leadA: "ELARA",
+          leadB: "KAELEN",
+          antagonist: "THE ARCHITECT AUTOMATON",
+          prop: "the levitating cosmic sphere projecting continents of starlight",
+          quoteA: "Look at the brass rings aligning—the White Cave was never a tomb. It is an anchor between stars.",
+          quoteB: "Gravity is inverting across the lower vaults! Grab my hand before the spire detaches!",
+          quoteC: "Seven spheres aligned. One heartbeat to bridge the astral veil forever."
+        },
+        5: {
+          locA: "EXT. OVERLOOK CLIFF - CITY OF AETHEL-LUX - DUSK",
+          locB: "EXT. GOLDEN CANALS OF ETERNAL DAWN - NIGHT",
+          locC: "INT. SUMMIT OF THE WHITE SKY-PORTAL - ETERNITY",
+          leadA: "ELARA",
+          leadB: "APPRENTICE LYRA",
+          antagonist: "KAELEN (MEMORY ECHO)",
+          prop: "the ancient silver cloak of the First Keeper",
+          quoteA: "Look down upon Aethel-Lux, Lyra. Golden towers where once there was only frozen darkness.",
+          quoteB: "The sky-portal is dimming, Keeper. Will the White Cave remember us when the cycle turns?",
+          quoteC: "Light never truly dies when it is passed from hand to hand. Welcome to Eternity."
+        }
+      };
+
+      const p = seasonProfiles[seasonNum];
+
+      const beats = [
+        {
+          type: "heading",
+          text: p.locA
+        },
+        {
+          type: "action",
+          text: `CAMERA PUSHES IN through swirling crystalline mist. ${ep.summary} Shadows dance across towering white quartz walls.`
+        },
+        {
+          type: "character",
+          character: p.leadA,
+          parenthetical: "(hushed, awe-struck)",
+          dialogue: p.quoteA
+        },
+        {
+          type: "heading",
+          text: p.locB
+        },
+        {
+          type: "action",
+          text: `${p.leadB} steps forward, raising ${p.prop}. A deep harmonic chord vibrates through the bedrock (SFX: LOW RESONANT CHOIR).`
+        },
+        {
+          type: "character",
+          character: p.leadB,
+          parenthetical: "(urgent, echoing)",
+          dialogue: p.quoteB
+        },
+        {
+          type: "heading",
+          text: p.locC
+        },
+        {
+          type: "action",
+          text: `WIDE CRANE SHOT: Luminescent particles spiral upward into the vaulted archway as "${ep.title.toUpperCase()}" reaches its turning point.`
+        },
+        {
+          type: "character",
+          character: p.leadA,
+          parenthetical: "(resolved, determined)",
+          dialogue: p.quoteC
+        },
+        {
+          type: "transition",
+          text: `CUT TO BLACK — END OF SEASON ${seasonNum}, PART ${partNum}: "${ep.title.toUpperCase()}"`
+        }
+      ];
+
+      scriptStore[key] = beats;
+      return beats;
+    }
+
+    // =========================================================================
+    // 3. APPLICATION STATE & PERSISTENCE
+    // =========================================================================
+    let currentSeason = 1;
+    let watchlistOnly = false;
+    let searchQuery = "";
+    let activeMapIndex = 0;
+
+    // Live Script Studio State
+    let studioSeason = 1;
+    let studioPart = 1;
+    let studioActiveLineIndex = 0;
+    let studioIsPlaying = false;
+    let studioVoiceEnabled = false;
+    let studioSpeed = 1.0;
+    let studioTimer = null;
+
+    // Cinema Player Modal State
+    let playerState = {
+      isOpen: false,
+      isTrailer: false,
+      season: 1,
+      part: 1,
+      playing: true,
+      elapsed: 0,
+      duration: 45,
+      syncScript: true
+    };
+
+    let watchedSet = new Set(JSON.parse(localStorage.getItem("wc_watched") || "[]"));
+    let watchlistSet = new Set(JSON.parse(localStorage.getItem("wc_watchlist") || '["1-1","2-1","3-1"]'));
+
+    const WORLD_LANDMARKS = [
+      {
+        name: "The Alabaster Cathedral",
+        depth: "Depth: 400 Fathoms • Season 1",
+        element: "Pure Alabaster Light",
+        guardian: "Elara of Oakhaven",
+        season: 1,
+        part: 1,
+        xPct: 20,
+        yPct: 32,
+        desc: "Carved into living white quartz beneath the frozen glacier of Oakhaven, this luminous archway sings with harmonic resonance whenever an heir of the First Dawn crosses its threshold."
+      },
+      {
+        name: "Loch Umbra & Biolume Jungle",
+        depth: "Depth: 1,800 Fathoms • Season 2",
+        element: "Turquoise Aether & Spores",
+        guardian: "Kaelen, Cavern Ranger",
+        season: 2,
+        part: 1,
+        xPct: 38,
+        yPct: 68,
+        desc: "A subterranean ocean lit by giant luminescent fungi and drifting cyan spores, patrolled by Leviathans and guarded by the rangers of the Sunken Bastion."
+      },
+      {
+        name: "The Prism Gate & Dragon Rift",
+        depth: "Depth: 2,900 Fathoms • Season 3",
+        element: "Amber Dragonfire & Quartz",
+        guardian: "The Matriarch",
+        season: 3,
+        part: 4,
+        xPct: 58,
+        yPct: 42,
+        desc: "A colossal white marble causeway spanning a molten chasm where ten thousand armored knights and winged ash-dragons clashed during the Crystal War."
+      },
+      {
+        name: "The Celestial Astrolabe Spire",
+        depth: "Depth: 4,200 Fathoms • Season 4",
+        element: "Starlight & Harmonic Brass",
+        guardian: "The Last Architect",
+        season: 4,
+        part: 1,
+        xPct: 74,
+        yPct: 26,
+        desc: "An ancient cosmic observatory hidden behind the White Spire whose rotating brass rings align the seven wandering worlds across the astral sea."
+      },
+      {
+        name: "Aethel-Lux, The Eternal City",
+        depth: "Heart of the Abyss • Season 5",
+        element: "Eternal Golden Radiance",
+        guardian: "Elara, Keeper of Eternity",
+        season: 5,
+        part: 1,
+        xPct: 84,
+        yPct: 72,
+        desc: "A sprawling subterranean metropolis of golden spires and luminous canals resting peacefully beneath the White Cave's eternal sky-portal."
+      }
+    ];
+
+    const CAST_LORE_CARDS = [
+      {
+        name: "Elara",
+        role: "Herald of the White Flame",
+        seasons: "Seasons 1, 4 & 5",
+        seasonRef: 1,
+        partRef: 1,
+        accent: "from-sky-300 to-indigo-400",
+        bio: "Once a quiet glacier archivist in Oakhaven, Elara awakens the harmonic crystal of the First Dawn and ascends from reluctant wanderer to eternal guardian of Aethel-Lux."
+      },
+      {
+        name: "Kaelen",
+        role: "Warden of the Aether-Lance",
+        seasons: "Seasons 2, 3 & 4",
+        seasonRef: 2,
+        partRef: 1,
+        accent: "from-teal-300 to-cyan-500",
+        bio: "An exiled cavern ranger who mastered the bioluminescent depths. Wielding a storm-forged aether-lance, he stands beside Elara against abyssal leviathans and dragon legions."
+      },
+      {
+        name: "The Matriarch",
+        role: "Sovereign of the Crystal Host",
+        seasons: "Seasons 3 & 4",
+        seasonRef: 3,
+        partRef: 1,
+        accent: "from-amber-300 to-orange-500",
+        bio: "Commander of winged cavern dragons and ten thousand armored spearmen. Driven by fear of a celestial collapse, she wages the Crystal War before finding redemption at the Astrolabe."
+      },
+      {
+        name: "The Alabaster Vault",
+        role: "Living Ark of the Architects",
+        seasons: "All 5 Seasons",
+        seasonRef: 4,
+        partRef: 7,
+        accent: "from-purple-300 to-gold",
+        bio: "More than a cavern beneath Aethelgard, the White Cave is a sentient stellar conduit built millennia ago to shelter humanity and bridge distant worlds."
+      }
+    ];
+
+    function epKey(s, p) {
+      return `${s}-${p}`;
+    }
+
+    function saveState() {
+      localStorage.setItem("wc_watched", JSON.stringify([...watchedSet]));
+      localStorage.setItem("wc_watchlist", JSON.stringify([...watchlistSet]));
+      updateGlobalProgressUI();
+    }
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById("toast-banner");
+      document.getElementById("toast-message").textContent = msg;
+      banner.classList.remove("opacity-0", "translate-y-4");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("opacity-0", "translate-y-4");
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 4. PROCEDURAL FANTASY ARTWORK ENGINE (HTML5 CANVAS)
+    // =========================================================================
+    function drawCaveArtwork(ctx, width, height, seasonNum, partNum = 1, time = 0, isPlayer = false) {
+      ctx.clearRect(0, 0, width, height);
+
+      const palettes = {
+        1: { bgTop: "#090d1f", bgMid: "#1e294b", caveCore: "#ffffff", caveRim: "#7dd3fc", particle: "#fde047" },
+        2: { bgTop: "#041318", bgMid: "#0b2e36", caveCore: "#ccfbf1", caveRim: "#2dd4bf", particle: "#5eead4" },
+        3: { bgTop: "#160d08", bgMid: "#362012", caveCore: "#fef3c7", caveRim: "#f59e0b", particle: "#fb923c" },
+        4: { bgTop: "#0e091f", bgMid: "#231942", caveCore: "#f3e8ff", caveRim: "#c084fc", particle: "#facc15" },
+        5: { bgTop: "#070b19", bgMid: "#172544", caveCore: "#ffffff", caveRim: "#bae6fd", particle: "#fef08a" }
+      };
+      const pal = palettes[seasonNum] || palettes[1];
+
+      const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
+      bgGrad.addColorStop(0, pal.bgTop);
+      bgGrad.addColorStop(0.6, pal.bgMid);
+      bgGrad.addColorStop(1, "#05060c");
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, width, height);
+
+      const centerX = width * (0.5 + Math.sin(time * 0.4 + partNum) * 0.02);
+      const centerY = height * 0.44;
+      const portalRadius = Math.min(width, height) * (0.42 + Math.sin(time * 1.2) * 0.015);
+
+      const glow = ctx.createRadialGradient(centerX, centerY, portalRadius * 0.05, centerX, centerY, portalRadius * 1.45);
+      glow.addColorStop(0, pal.caveCore);
+      glow.addColorStop(0.38, pal.caveRim);
+      glow.addColorStop(0.75, "rgba(30, 41, 82, 0.25)");
+      glow.addColorStop(1, "rgba(7, 8, 15, 0)");
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(centerX, centerY, portalRadius * 1.45, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Concentric cavern arch rings
+      for (let i = 4; i >= 1; i--) {
+        ctx.save();
+        ctx.beginPath();
+        const rx = portalRadius * (0.42 + i * 0.14);
+        const ry = portalRadius * (0.64 + i * 0.16);
+        for (let a = 0; a <= Math.PI * 2 + 0.1; a += 0.18) {
+          const jag = Math.sin(a * 7 + i * 2 + partNum) * (8 + i * 3);
+          const x = centerX + Math.cos(a) * (rx + jag);
+          const y = centerY + Math.sin(a) * (ry + jag);
+          if (a === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.closePath();
+        ctx.strokeStyle = i === 1 ? "rgba(255,255,255,0.65)" : `rgba(186, 230, 253, ${0.14 * (5 - i)})`;
+        ctx.lineWidth = i === 1 ? 3 : 2;
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Season-specific iconic motifs
+      if (seasonNum === 2) {
+        ctx.strokeStyle = "rgba(45, 212, 191, 0.45)";
+        ctx.lineWidth = 3;
+        for (let t = 0; t < 5; t++) {
+          ctx.beginPath();
+          const baseX = width * (0.15 + t * 0.18);
+          ctx.moveTo(baseX, height);
+          ctx.bezierCurveTo(
+            baseX + Math.sin(time * 2 + t) * 35,
+            height * 0.7,
+            baseX - Math.cos(time * 1.5 + t) * 35,
+            height * 0.45,
+            baseX + Math.sin(time + t) * 20,
+            height * 0.25
+          );
+          ctx.stroke();
+        }
+      } else if (seasonNum === 3) {
+        const dx = centerX + Math.cos(time * 0.9) * (width * 0.18);
+        const dy = centerY - height * 0.08 + Math.sin(time * 1.8) * 14;
+        const flap = Math.sin(time * 6) * 16;
+        ctx.fillStyle = "rgba(15, 10, 8, 0.88)";
+        ctx.beginPath();
+        ctx.moveTo(dx, dy);
+        ctx.quadraticCurveTo(dx - 35, dy - 28 - flap, dx - 68, dy - 6 + flap * 0.4);
+        ctx.lineTo(dx - 24, dy + 8);
+        ctx.lineTo(dx, dy + 16);
+        ctx.lineTo(dx + 24, dy + 8);
+        ctx.lineTo(dx + 68, dy - 6 + flap * 0.4);
+        ctx.quadraticCurveTo(dx + 35, dy - 28 - flap, dx, dy);
+        ctx.fill();
+      } else if (seasonNum === 4) {
+        ctx.save();
+        ctx.translate(centerX, centerY - height * 0.04);
+        ctx.rotate(time * 0.25);
+        ctx.strokeStyle = "rgba(250, 204, 21, 0.55)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(0, 0, portalRadius * 0.55, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(0, 0, portalRadius * 0.36, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      } else if (seasonNum === 5) {
+        ctx.fillStyle = "rgba(10, 14, 28, 0.92)";
+        const spirePositions = [0.22, 0.31, 0.68, 0.77, 0.84];
+        spirePositions.forEach((sp, idx) => {
+          const sx = width * sp;
+          const sh = height * (0.24 + (idx % 3) * 0.07);
+          ctx.fillRect(sx - 12, height - sh, 24, sh);
+          ctx.fillStyle = "#fde047";
+          ctx.fillRect(sx - 3, height - sh + 12, 6, 8);
+          ctx.fillStyle = "rgba(10, 14, 28, 0.92)";
+        });
+      }
+
+      // Floating glowing motes
+      const count = isPlayer ? 28 : 14;
+      for (let i = 0; i < count; i++) {
+        const px = ((i * 73 + partNum * 29 + time * 18) % width);
+        const py = height - ((i * 51 + time * (22 + (i % 5) * 6)) % height);
+        const r = 1.4 + (i % 3) * 1.1;
+        ctx.fillStyle = pal.particle;
+        ctx.globalAlpha = 0.35 + 0.55 * Math.abs(Math.sin(time * 2 + i));
+        ctx.beginPath();
+        ctx.arc(px, py, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      // Foreground silhouette of Elara holding the glowing golden orb on Hero & Season 1/5 banners
+      if (!isPlayer && (seasonNum === 1 || seasonNum === 5) && width > 520) {
+        const figX = width * 0.73;
+        const figY = height * 0.87;
+        const scale = Math.min(width, height) * 0.0024;
+        ctx.save();
+        ctx.translate(figX, figY);
+        ctx.scale(scale, scale);
+
+        ctx.fillStyle = "#090b16";
+        ctx.beginPath();
+        ctx.arc(0, -115, 11, 0, Math.PI * 2);
+        ctx.moveTo(-14, -98);
+        ctx.lineTo(16, -98);
+        ctx.lineTo(36, 15);
+        ctx.lineTo(-32, 15);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.strokeStyle = "#090b16";
+        ctx.lineWidth = 7;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(10, -88);
+        ctx.lineTo(38, -108);
+        ctx.stroke();
+
+        const orbPulse = 14 + Math.sin(time * 3) * 3;
+        const orbGlow = ctx.createRadialGradient(42, -116, 2, 42, -116, orbPulse * 2.5);
+        orbGlow.addColorStop(0, "#ffffff");
+        orbGlow.addColorStop(0.35, "#fde047");
+        orbGlow.addColorStop(1, "rgba(253, 224, 71, 0)");
+        ctx.fillStyle = orbGlow;
+        ctx.beginPath();
+        ctx.arc(42, -116, orbPulse * 2.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // =========================================================================
+    // 5. LIVE MOVIE SCRIPT STUDIO LOGIC (TELEPROMPTER, VOICE, EDITOR, EXPORT)
+    // =========================================================================
+    function initScriptStudioSelectors() {
+      const seasonSel = document.getElementById("script-season-select");
+      seasonSel.innerHTML = SAGA_DATA.map(s =>
+        `<option value="${s.season}">Season ${s.season}: ${s.title}</option>`
+      ).join("");
+      populateScriptPartSelector(studioSeason);
+    }
+
+    function populateScriptPartSelector(seasonNum) {
+      const partSel = document.getElementById("script-part-select");
+      const s = SAGA_DATA[seasonNum - 1];
+      partSel.innerHTML = s.episodes.map(ep =>
+        `<option value="${ep.part}">Part ${ep.part}: ${ep.title}</option>`
+      ).join("");
+      partSel.value = String(studioPart);
+    }
+
+    function onScriptSelectorChange() {
+      stopScriptPlayback();
+      const newSeason = parseInt(document.getElementById("script-season-select").value, 10);
+      if (newSeason !== studioSeason) {
+        studioSeason = newSeason;
+        studioPart = 1;
+        populateScriptPartSelector(studioSeason);
+      } else {
+        studioPart = parseInt(document.getElementById("script-part-select").value, 10);
+      }
+      studioActiveLineIndex = 0;
+      renderLiveScriptStudio();
+    }
+
+    function loadSeasonIntoScriptStudio(seasonNum) {
+      jumpToScript(seasonNum, 1);
+    }
+
+    function jumpToScript(seasonNum, partNum) {
+      stopScriptPlayback();
+      studioSeason = seasonNum;
+      studioPart = partNum;
+      studioActiveLineIndex = 0;
+      document.getElementById("script-season-select").value = String(seasonNum);
+      populateScriptPartSelector(seasonNum);
+      renderLiveScriptStudio();
+      document.getElementById("live-script-studio").scrollIntoView({ behavior: "smooth" });
+      showToast(`Loaded Live Screenplay: S${seasonNum}:Part ${partNum}`);
+    }
+
+    function renderLiveScriptStudio() {
+      const s = SAGA_DATA[studioSeason - 1];
+      const ep = s.episodes[studioPart - 1];
+      const beats = getScriptBeats(studioSeason, studioPart);
+
+      document.getElementById("script-doc-meta").textContent =
+        `WHITE CAVE • SEASON ${s.season}, PART ${ep.part} • SHOOTING SCRIPT`;
+      document.getElementById("script-doc-title").textContent =
+        `“${ep.title.toUpperCase()}”`;
+
+      const container = document.getElementById("studio-script-scroll");
+      container.innerHTML = beats.map((beat, idx) => {
+        const isActive = idx === studioActiveLineIndex;
+        const activeClass = isActive ? "script-line-active rounded-xl px-3.5 py-2.5" : "px-3.5 py-2 rounded-xl hover:bg-white/5 border-l-3 border-transparent";
+
+        if (beat.type === "heading") {
+          return `
+            <div id="script-beat-${idx}" onclick="selectScriptLine(${idx})" ondblclick="editScriptLine(${idx})"
+              class="${activeClass} cursor-pointer transition-all">
+              <span class="font-bold text-gold-light uppercase tracking-wider block">${beat.text}</span>
+            </div>
+          `;
+        } else if (beat.type === "action") {
+          return `
+            <div id="script-beat-${idx}" onclick="selectScriptLine(${idx})" ondblclick="editScriptLine(${idx})"
+              class="${activeClass} cursor-pointer transition-all text-slate-300">
+              ${beat.text}
+            </div>
+          `;
+        } else if (beat.type === "character") {
+          return `
+            <div id="script-beat-${idx}" onclick="selectScriptLine(${idx})" ondblclick="editScriptLine(${idx})"
+              class="${activeClass} cursor-pointer transition-all max-w-xl mx-auto">
+              <div class="text-center font-bold text-tealGlow tracking-widest uppercase">${beat.character}</div>
+              ${beat.parenthetical ? `<div class="text-center text-xs text-slate-400 italic">${beat.parenthetical}</div>` : ""}
+              <p class="text-white mt-1 text-left sm:px-6">${beat.dialogue}</p>
+            </div>
+          `;
+        } else {
+          return `
+            <div id="script-beat-${idx}" onclick="selectScriptLine(${idx})"
+              class="${activeClass} cursor-pointer transition-all text-right font-bold text-gold uppercase tracking-wider pt-2">
+              ${beat.text}
+            </div>
+          `;
+        }
+      }).join("");
+
+      updateStudioMonitorHUD();
+    }
+
+    function updateStudioMonitorHUD() {
+      const beats = getScriptBeats(studioSeason, studioPart);
+      const currentBeat = beats[studioActiveLineIndex] || beats[0];
+
+      // Find nearest preceding scene heading
+      let nearestHeading = "INT. THE WHITE CAVE - CONTINUOUS";
+      for (let i = studioActiveLineIndex; i >= 0; i--) {
+        if (beats[i].type === "heading") {
+          nearestHeading = beats[i].text;
+          break;
+        }
+      }
+
+      document.getElementById("studio-scene-counter").textContent =
+        `BEAT ${studioActiveLineIndex + 1} / ${beats.length}`;
+      document.getElementById("studio-monitor-heading").textContent = nearestHeading;
+
+      const previewEl = document.getElementById("studio-active-beat-preview");
+      if (currentBeat.type === "character") {
+        previewEl.innerHTML = `<strong class="text-tealGlow">${currentBeat.character}:</strong> “${currentBeat.dialogue}”`;
+      } else {
+        previewEl.textContent = currentBeat.text;
+      }
+
+      // Draw live scene monitor canvas frame
+      const c = document.getElementById("studio-monitor-canvas");
+      if (c) {
+        drawCaveArtwork(c.getContext("2d"), c.width, c.height, studioSeason, studioPart, studioActiveLineIndex * 1.15, true);
+      }
+
+      // Smooth auto-scroll inside script reader
+      const activeEl = document.getElementById(`script-beat-${studioActiveLineIndex}`);
+      if (activeEl) {
+        activeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    function selectScriptLine(idx) {
+      studioActiveLineIndex = idx;
+      renderLiveScriptStudio();
+      if (studioVoiceEnabled) {
+        speakBeat(getScriptBeats(studioSeason, studioPart)[idx]);
+      }
+    }
+
+    function editScriptLine(idx) {
+      const beats = getScriptBeats(studioSeason, studioPart);
+      const beat = beats[idx];
+      const targetEl = document.getElementById(`script-beat-${idx}`);
+      if (!targetEl || targetEl.querySelector("input")) return;
+
+      const currentVal = beat.type === "character" ? beat.dialogue : beat.text;
+      targetEl.innerHTML = `
+        <div class="flex items-center gap-2" onclick="event.stopPropagation()">
+          <input id="inline-edit-input" type="text" value="${currentVal.replace(/"/g, "&quot;")}"
+            class="flex-1 px-3 py-1.5 rounded-lg bg-void border border-gold text-white font-script text-xs focus:outline-none" />
+          <button onclick="saveInlineEdit(${idx})" class="px-3 py-1.5 rounded-lg bg-gold text-void font-bold text-xs">Save</button>
+        </div>
+      `;
+      const inp = document.getElementById("inline-edit-input");
+      inp.focus();
+      inp.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") saveInlineEdit(idx);
+      });
+    }
+
+    function saveInlineEdit(idx) {
+      const inp = document.getElementById("inline-edit-input");
+      if (!inp) return;
+      const val = inp.value.trim();
+      if (val) {
+        const beats = getScriptBeats(studioSeason, studioPart);
+        if (beats[idx].type === "character") beats[idx].dialogue = val;
+        else beats[idx].text = val;
+        showToast("Screenplay line updated live");
+      }
+      renderLiveScriptStudio();
+    }
+
+    function addCustomScriptLine(e) {
+      e.preventDefault();
+      const type = document.getElementById("new-line-type").value;
+      const charName = document.getElementById("new-line-character").value.trim().toUpperCase() || "ELARA";
+      const textVal = document.getElementById("new-line-text").value.trim();
+      if (!textVal) return;
+
+      const beats = getScriptBeats(studioSeason, studioPart);
+      // Insert right before the final CUT TO BLACK transition
+      const insertPos = Math.max(0, beats.length - 1);
+      if (type === "dialogue") {
+        beats.splice(insertPos, 0, {
+          type: "character",
+          character: charName,
+          parenthetical: "(live studio addition)",
+          dialogue: textVal
+        });
+      } else if (type === "heading") {
+        beats.splice(insertPos, 0, {
+          type: "heading",
+          text: textVal.toUpperCase()
+        });
+      } else {
+        beats.splice(insertPos, 0, {
+          type: "action",
+          text: textVal
+        });
+      }
+
+      document.getElementById("new-line-text").value = "";
+      studioActiveLineIndex = insertPos;
+      renderLiveScriptStudio();
+      showToast(`Added ${type} beat to S${studioSeason}:Part ${studioPart}`);
+    }
+
+    function toggleScriptPlayback() {
+      if (studioIsPlaying) {
+        stopScriptPlayback();
+      } else {
+        startScriptPlayback();
+      }
+    }
+
+    function startScriptPlayback() {
+      studioIsPlaying = true;
+      document.getElementById("studio-play-label").textContent = "Pause Table-Read";
+      document.getElementById("studio-play-icon").innerHTML = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+
+      const beats = getScriptBeats(studioSeason, studioPart);
+      if (studioVoiceEnabled) {
+        speakBeat(beats[studioActiveLineIndex]);
+      }
+
+      const stepMs = Math.round(3400 / studioSpeed);
+      clearInterval(studioTimer);
+      studioTimer = setInterval(() => {
+        const currentBeats = getScriptBeats(studioSeason, studioPart);
+        if (studioActiveLineIndex < currentBeats.length - 1) {
+          studioActiveLineIndex++;
+          renderLiveScriptStudio();
+          if (studioVoiceEnabled) {
+            speakBeat(currentBeats[studioActiveLineIndex]);
+          }
+        } else {
+          stopScriptPlayback();
+          showToast(`Completed live reading of S${studioSeason}:Part ${studioPart}`);
+        }
+      }, stepMs);
+    }
+
+    function stopScriptPlayback() {
+      studioIsPlaying = false;
+      clearInterval(studioTimer);
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      const lbl = document.getElementById("studio-play-label");
+      const icon = document.getElementById("studio-play-icon");
+      if (lbl) lbl.textContent = "Play Live Script";
+      if (icon) icon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+    }
+
+    function toggleVoiceActing() {
+      studioVoiceEnabled = !studioVoiceEnabled;
+      const btn = document.getElementById("studio-voice-btn");
+      const lbl = document.getElementById("studio-voice-label");
+      if (studioVoiceEnabled) {
+        lbl.textContent = "Voice: ON";
+        btn.classList.add("border-tealGlow/50", "text-tealGlow", "bg-tealGlow/10");
+        speakBeat(getScriptBeats(studioSeason, studioPart)[studioActiveLineIndex]);
+        showToast("Web Speech character table-read enabled");
+      } else {
+        lbl.textContent = "Voice: OFF";
+        btn.classList.remove("border-tealGlow/50", "text-tealGlow", "bg-tealGlow/10");
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      }
+    }
+
+    function speakBeat(beat) {
+      if (!beat || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const textToSpeak = beat.type === "character" ? beat.dialogue : beat.text;
+      const utter = new SpeechSynthesisUtterance(textToSpeak);
+      utter.rate = studioSpeed;
+      if (beat.type === "character") {
+        if (beat.character.includes("ELARA") || beat.character.includes("LYRA")) {
+          utter.pitch = 1.18;
+        } else if (beat.character.includes("KAELEN")) {
+          utter.pitch = 0.85;
+        } else if (beat.character.includes("MATRIARCH")) {
+          utter.pitch = 0.95;
+        }
+      } else {
+        utter.pitch = 1.0;
+      }
+      window.speechSynthesis.speak(utter);
+    }
+
+    function cycleScriptSpeed() {
+      const speeds = [0.75, 1.0, 1.25, 1.5];
+      const idx = speeds.indexOf(studioSpeed);
+      studioSpeed = speeds[(idx + 1) % speeds.length];
+      document.getElementById("studio-speed-btn").textContent = `${studioSpeed.toFixed(studioSpeed === 1 || studioSpeed === 1.5 ? 1 : 2)}x`;
+      if (studioIsPlaying) {
+        startScriptPlayback();
+      }
+    }
+
+    function downloadCurrentScript() {
+      const s = SAGA_DATA[studioSeason - 1];
+      const ep = s.episodes[studioPart - 1];
+      const beats = getScriptBeats(studioSeason, studioPart);
+
+      let content = `Title: WHITE CAVE — SEASON ${s.season}, PART ${ep.part}: ${ep.title.toUpperCase()}\n`;
+      content += `Credit: Written for Aether+ Originals\n`;
+      content += `Draft date: Shooting Draft\n\n============================================================\n\n`;
+
+      beats.forEach(b => {
+        if (b.type === "heading") content += `${b.text}\n\n`;
+        else if (b.type === "action") content += `${b.text}\n\n`;
+        else if (b.type === "character") {
+          content += `\t\t\t${b.character}\n`;
+          if (b.parenthetical) content += `\t\t${b.parenthetical}\n`;
+          content += `\t${b.dialogue}\n\n`;
+        } else {
+          content += `\t\t\t\t\t${b.text}\n\n`;
+        }
+      });
+
+      const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `White_Cave_S${s.season}_Part${ep.part}_${ep.title.replace(/\s+/g, "_")}.fountain`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Exported S${s.season}:Part ${ep.part} screenplay (.fountain)`);
+    }
+
+    function openCurrentScriptInCinema() {
+      stopScriptPlayback();
+      openPlayer(studioSeason, studioPart, true);
+    }
+
+    // =========================================================================
+    // 6. HOMEPAGE UI RENDERING (POSTERS, TABS, SHOWCASE, EPISODES, MAP, CAST)
+    // =========================================================================
+    function renderPosterStrip() {
+      const container = document.getElementById("poster-strip-grid");
+      container.innerHTML = SAGA_DATA.map((s) => {
+        const isCurrent = s.season === currentSeason && !watchlistOnly && !searchQuery;
+        return `
+          <div onclick="jumpToSeasonFromPoster(${s.season})"
+            class="group relative rounded-2xl overflow-hidden border ${isCurrent ? "border-gold shadow-glow" : "border-gold/30 hover:border-gold"} bg-abyss cursor-pointer transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between h-[350px] sm:h-[380px]">
+            <canvas id="poster-panel-canvas-${s.season}" width="320" height="440" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"></canvas>
+            <div class="absolute inset-0 bg-gradient-to-b from-void/85 via-transparent to-void/95"></div>
+
+            <div class="relative p-4 text-center space-y-1">
+              <span class="block font-display text-xs font-bold tracking-[0.22em] text-gold-light uppercase">
+                SEASON ${s.season}:
+              </span>
+              <h3 class="font-display text-base sm:text-lg font-black tracking-wider text-white uppercase leading-tight">
+                ${s.title}
+              </h3>
+            </div>
+
+            <div class="relative p-4 text-center space-y-2">
+              <div class="inline-block px-3 py-1 rounded-full bg-void/80 border border-gold/40 font-display text-xs tracking-[0.2em] text-amber-100 uppercase">
+                &lsquo;${s.character}&rsquo;
+              </div>
+              <div class="font-display text-sm font-bold tracking-[0.25em] text-gold uppercase">
+                8 PARTS &bull; S${s.season}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      SAGA_DATA.forEach((s) => {
+        const c = document.getElementById(`poster-panel-canvas-${s.season}`);
+        if (c) {
+          drawCaveArtwork(c.getContext("2d"), c.width, c.height, s.season, 1, s.season * 1.4, false);
+        }
+      });
+    }
+
+    function jumpToSeasonFromPoster(seasonNum) {
+      selectSeason(seasonNum);
+      document.getElementById("seasons-explorer").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function renderSeasonTabs() {
+      const container = document.getElementById("season-tabs");
+      container.innerHTML = SAGA_DATA.map((s) => {
+        const isSelected = s.season === currentSeason && !watchlistOnly && !searchQuery;
+        const watchedInSeason = s.episodes.filter(e => watchedSet.has(epKey(s.season, e.part))).length;
+        return `
+          <button onclick="selectSeason(${s.season})"
+            class="text-left p-4 rounded-2xl transition-all duration-200 border ${
+              isSelected
+                ? "bg-cavern border-gold shadow-glow scale-[1.01]"
+                : "bg-abyss/70 border-white/10 hover:border-white/25 hover:bg-abyss"
+            }">
+            <div class="flex items-center justify-between text-[11px] font-bold tracking-widest uppercase ${isSelected ? "text-gold-light" : "text-slate-400"}">
+              <span>Season ${s.season}</span>
+              <span>${watchedInSeason}/8</span>
+            </div>
+            <div class="font-display font-bold text-sm sm:text-base text-white mt-1 truncate">
+              ${s.title}
+            </div>
+            <div class="text-xs text-slate-400 mt-0.5 truncate">
+              &lsquo;${s.character}&rsquo; &bull; 8 Parts
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderSeasonShowcase() {
+      const s = SAGA_DATA[currentSeason - 1];
+      const watchedInSeason = s.episodes.filter(e => watchedSet.has(epKey(s.season, e.part))).length;
+
+      document.getElementById("showcase-season-num").textContent = s.season;
+      document.getElementById("showcase-subtitle").textContent = `SEASON ${s.season} • 8 PARTS`;
+      document.getElementById("showcase-lead").textContent = `Lead: ‘${s.character}’`;
+      document.getElementById("showcase-title").textContent = s.title.toUpperCase();
+      document.getElementById("showcase-synopsis").textContent = s.synopsis;
+      document.getElementById("showcase-watched-count").textContent = `${watchedInSeason} / 8 Watched`;
+      document.getElementById("showcase-play-btn").setAttribute("onclick", `openPlayer(${s.season}, 1, true)`);
+      document.getElementById("showcase-script-btn").setAttribute("onclick", `loadSeasonIntoScriptStudio(${s.season})`);
+
+      const canvas = document.getElementById("season-canvas");
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = Math.max(480, Math.floor(rect.width));
+      canvas.height = Math.max(300, Math.floor(rect.height));
+      drawCaveArtwork(canvas.getContext("2d"), canvas.width, canvas.height, s.season, 1, 1.2, false);
+    }
+
+    function renderEpisodesGrid() {
+      const grid = document.getElementById("episodes-grid");
+      const heading = document.getElementById("episodes-section-heading");
+      let itemsToRender = [];
+
+      if (searchQuery.trim().length > 0) {
+        const q = searchQuery.trim().toLowerCase();
+        heading.textContent = `SEARCH RESULTS FOR "${searchQuery.toUpperCase()}"`;
+        SAGA_DATA.forEach(s => {
+          s.episodes.forEach(ep => {
+            const beatsText = getScriptBeats(s.season, ep.part).map(b => b.dialogue || b.text || "").join(" ").toLowerCase();
+            if (
+              ep.title.toLowerCase().includes(q) ||
+              ep.summary.toLowerCase().includes(q) ||
+              s.title.toLowerCase().includes(q) ||
+              s.character.toLowerCase().includes(q) ||
+              beatsText.includes(q)
+            ) {
+              itemsToRender.push({ seasonObj: s, ep });
+            }
+          });
+        });
+      } else if (watchlistOnly) {
+        heading.textContent = `MY WATCHLIST (${watchlistSet.size} SAVED CHAPTERS)`;
+        SAGA_DATA.forEach(s => {
+          s.episodes.forEach(ep => {
+            if (watchlistSet.has(epKey(s.season, ep.part))) {
+              itemsToRender.push({ seasonObj: s, ep });
+            }
+          });
+        });
+      } else {
+        const s = SAGA_DATA[currentSeason - 1];
+        heading.textContent = `SEASON ${s.season}: ${s.title.toUpperCase()} — ALL 8 PARTS`;
+        itemsToRender = s.episodes.map(ep => ({ seasonObj: s, ep }));
+      }
+
+      if (itemsToRender.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-3xl border border-white/10 bg-abyss/60 p-12 text-center space-y-3">
+            <p class="font-display text-lg text-white">${searchQuery ? "No Matching Chapters or Scripts Found" : "Your Watchlist is Empty"}</p>
+            <p class="text-sm text-slate-400">${searchQuery ? "Try searching for Elara, Kaelen, Leviathan, Dragon, Astrolabe, or Eternity." : "Bookmark any of the 40 chapters across Seasons 1–5 to build your personal marathon queue."}</p>
+            <button onclick="resetFilters()" class="mt-2 px-5 py-2.5 rounded-xl bg-gold text-void font-bold text-xs">Browse All Seasons</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = itemsToRender.map(({ seasonObj, ep }) => {
+        const key = epKey(seasonObj.season, ep.part);
+        const isWatched = watchedSet.has(key);
+        const isSaved = watchlistSet.has(key);
+        const canvasId = `thumb-${seasonObj.season}-${ep.part}`;
+        const showSeasonTag = watchlistOnly || searchQuery.trim().length > 0;
+
+        return `
+          <article class="group rounded-2xl overflow-hidden bg-abyss border ${isWatched ? "border-tealGlow/40" : "border-white/10"} hover:border-gold/60 transition-all duration-300 flex flex-col justify-between shadow-lg hover:-translate-y-1">
+            <div>
+              <div onclick="openPlayer(${seasonObj.season}, ${ep.part}, true)" class="relative aspect-video bg-void cursor-pointer overflow-hidden">
+                <canvas id="${canvasId}" width="400" height="225" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></canvas>
+                <div class="absolute inset-0 bg-gradient-to-t from-abyss via-transparent to-black/30"></div>
+
+                <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div class="w-12 h-12 rounded-full bg-white/95 text-void flex items-center justify-center shadow-cave">
+                    <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </div>
+                </div>
+
+                <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between">
+                  <span class="px-2.5 py-0.5 rounded-md bg-void/85 border border-white/15 text-[11px] font-bold text-gold-light">
+                    ${showSeasonTag ? `S${seasonObj.season}:E${ep.part}` : `PART ${ep.part}`}
+                  </span>
+                  <span class="px-2 py-0.5 rounded-md bg-void/85 text-[11px] font-mono text-slate-300">
+                    ${ep.runtime}
+                  </span>
+                </div>
+
+                ${isWatched ? `
+                  <div class="absolute bottom-2 right-2.5 px-2 py-0.5 rounded-md bg-tealGlow/20 border border-tealGlow/50 text-tealGlow text-[10px] font-bold uppercase tracking-wider">
+                    Watched
+                  </div>
+                ` : ""}
+              </div>
+
+              <div class="p-4 space-y-2">
+                <h4 onclick="openPlayer(${seasonObj.season}, ${ep.part}, true)" class="font-display font-bold text-base text-white group-hover:text-gold-light transition cursor-pointer leading-snug">
+                  ${ep.title}
+                </h4>
+                <p class="text-xs text-slate-400 leading-relaxed line-clamp-3">
+                  ${ep.summary}
+                </p>
+              </div>
+            </div>
+
+            <div class="px-4 pb-4 pt-2 flex items-center justify-between gap-2 border-t border-white/5">
+              <div class="flex items-center gap-1.5">
+                <button onclick="openPlayer(${seasonObj.season}, ${ep.part}, true)" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold hover:text-void text-gold-light text-xs font-bold transition">
+                  Watch
+                </button>
+                <button onclick="jumpToScript(${seasonObj.season}, ${ep.part})" class="px-2.5 py-1.5 rounded-lg bg-tealGlow/15 hover:bg-tealGlow hover:text-void text-tealGlow text-xs font-bold transition">
+                  Read Script
+                </button>
+              </div>
+
+              <div class="flex items-center gap-1">
+                <button onclick="toggleWatched(${seasonObj.season}, ${ep.part})" title="Toggle Watched"
+                  class="p-1.5 rounded-lg border transition ${isWatched ? "bg-tealGlow/15 border-tealGlow/50 text-tealGlow" : "bg-white/5 border-white/10 text-slate-400 hover:text-white"}">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                  </svg>
+                </button>
+                <button onclick="toggleWatchlist(${seasonObj.season}, ${ep.part})" title="Save to My List"
+                  class="p-1.5 rounded-lg border transition ${isSaved ? "bg-gold/20 border-gold/50 text-gold-light" : "bg-white/5 border-white/10 text-slate-400 hover:text-white"}">
+                  <svg class="w-4 h-4" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      itemsToRender.forEach(({ seasonObj, ep }) => {
+        const c = document.getElementById(`thumb-${seasonObj.season}-${ep.part}`);
+        if (c) {
+          drawCaveArtwork(c.getContext("2d"), c.width, c.height, seasonObj.season, ep.part, ep.part * 0.85, false);
+        }
+      });
+    }
+
+    function renderWorldMap() {
+      const canvas = document.getElementById("world-map-canvas");
+      const hotspotsLayer = document.getElementById("map-hotspots-layer");
+      if (!canvas || !hotspotsLayer) return;
+
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = Math.max(520, Math.floor(rect.width));
+      canvas.height = Math.max(360, Math.floor(rect.height));
+      const ctx = canvas.getContext("2d");
+      const w = canvas.width;
+      const h = canvas.height;
+
+      const grad = ctx.createRadialGradient(w * 0.5, h * 0.5, 20, w * 0.5, h * 0.5, w * 0.7);
+      grad.addColorStop(0, "#151d38");
+      grad.addColorStop(1, "#060811");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, w, h);
+
+      ctx.strokeStyle = "rgba(212, 175, 55, 0.16)";
+      ctx.lineWidth = 1;
+      for (let r = 60; r < w * 0.6; r += 65) {
+        ctx.beginPath();
+        ctx.arc(w * 0.5, h * 0.5, r, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      ctx.save();
+      ctx.strokeStyle = "rgba(212, 175, 55, 0.65)";
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([7, 6]);
+      ctx.beginPath();
+      WORLD_LANDMARKS.forEach((lm, idx) => {
+        const px = (lm.xPct / 100) * w;
+        const py = (lm.yPct / 100) * h;
+        if (idx === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      });
+      ctx.stroke();
+      ctx.restore();
+
+      hotspotsLayer.innerHTML = WORLD_LANDMARKS.map((lm, idx) => {
+        const active = idx === activeMapIndex;
+        return `
+          <button onclick="selectMapLandmark(${idx})"
+            style="left: ${lm.xPct}%; top: ${lm.yPct}%;"
+            class="absolute -translate-x-1/2 -translate-y-1/2 group focus:outline-none">
+            <span class="block w-5 h-5 rounded-full ${active ? "bg-gold scale-125 ring-4 ring-gold/35" : "bg-sky-200/80 hover:bg-gold"} transition-all shadow-lg"></span>
+            <span class="mt-1.5 px-2.5 py-0.5 rounded-md text-[10px] font-display font-bold tracking-wider uppercase whitespace-nowrap block ${
+              active ? "bg-gold text-void" : "bg-void/85 text-slate-200 border border-white/15"
+            }">
+              S${lm.season}: ${lm.name.split("&")[0].trim()}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      const selected = WORLD_LANDMARKS[activeMapIndex];
+      document.getElementById("map-region-badge").textContent = selected.depth;
+      document.getElementById("map-region-title").textContent = selected.name;
+      document.getElementById("map-region-desc").textContent = selected.desc;
+      document.getElementById("map-region-element").textContent = selected.element;
+      document.getElementById("map-region-guardian").textContent = selected.guardian;
+      document.getElementById("map-launch-label").textContent = `Watch Landmark (S${selected.season}:P${selected.part})`;
+      document.getElementById("map-launch-btn").setAttribute("onclick", `openPlayer(${selected.season}, ${selected.part}, true)`);
+      document.getElementById("map-script-btn").setAttribute("onclick", `jumpToScript(${selected.season}, ${selected.part})`);
+    }
+
+    function selectMapLandmark(idx) {
+      activeMapIndex = idx;
+      renderWorldMap();
+    }
+
+    function renderCastLoreCards() {
+      const grid = document.getElementById("cast-lore-grid");
+      if (!grid) return;
+      grid.innerHTML = CAST_LORE_CARDS.map((card, i) => `
+        <article class="rounded-2xl overflow-hidden bg-abyss border border-white/10 hover:border-gold/50 transition-all duration-300 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="relative h-44 bg-void overflow-hidden">
+              <canvas id="cast-canvas-${i}" width="360" height="190" class="w-full h-full object-cover"></canvas>
+              <div class="absolute inset-0 bg-gradient-to-t from-abyss via-abyss/30 to-transparent"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-void/85 border border-white/15 text-[10px] font-semibold text-gold-light">
+                ${card.seasons}
+              </span>
+              <div class="absolute bottom-3 left-4">
+                <h3 class="font-display text-xl font-bold text-white">${card.name}</h3>
+                <span class="text-xs font-medium bg-gradient-to-r ${card.accent} bg-clip-text text-transparent font-semibold">
+                  ${card.role}
+                </span>
+              </div>
+            </div>
+            <p class="p-4 text-xs text-slate-300 leading-relaxed">
+              ${card.bio}
+            </p>
+          </div>
+          <div class="px-4 pb-4 flex items-center gap-2">
+            <button onclick="openPlayer(${card.seasonRef}, ${card.partRef}, true)"
+              class="flex-1 py-2 px-3 rounded-xl bg-white/5 hover:bg-gold hover:text-void border border-white/10 text-xs font-semibold text-slate-200 transition">
+              Watch S${card.seasonRef}:P${card.partRef}
+            </button>
+            <button onclick="jumpToScript(${card.seasonRef}, ${card.partRef})"
+              class="py-2 px-3 rounded-xl bg-tealGlow/15 hover:bg-tealGlow hover:text-void border border-tealGlow/30 text-xs font-semibold text-tealGlow transition">
+              Script
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      CAST_LORE_CARDS.forEach((card, i) => {
+        const c = document.getElementById(`cast-canvas-${i}`);
+        if (c) {
+          drawCaveArtwork(c.getContext("2d"), c.width, c.height, card.seasonRef, card.partRef, (i + 1) * 1.7, false);
+        }
+      });
+    }
+
+    function updateGlobalProgressUI() {
+      const total = 40;
+      const count = watchedSet.size;
+      const pct = Math.round((count / total) * 100);
+      document.getElementById("global-progress-bar").style.width = `${pct}%`;
+      document.getElementById("global-progress-text").textContent = `${count}/40`;
+      document.getElementById("watchlist-count").textContent = watchlistSet.size;
+
+      let nextUnwatched = null;
+      outer: for (const s of SAGA_DATA) {
+        for (const ep of s.episodes) {
+          if (!watchedSet.has(epKey(s.season, ep.part))) {
+            nextUnwatched = { s: s.season, p: ep.part, title: ep.title };
+            break outer;
+          }
+        }
+      }
+      const heroBtn = document.getElementById("hero-play-label");
+      const heroBtnEl = document.getElementById("hero-primary-btn");
+      if (nextUnwatched) {
+        heroBtn.textContent = count > 0
+          ? `Continue S${nextUnwatched.s}:P${nextUnwatched.p} — ${nextUnwatched.title}`
+          : `Watch & Read S1:P1`;
+        heroBtnEl.setAttribute("onclick", `openPlayer(${nextUnwatched.s}, ${nextUnwatched.p}, true)`);
+      } else {
+        heroBtn.textContent = "Rewatch S1:P1 — The Whispering Alabaster";
+        heroBtnEl.setAttribute("onclick", "openPlayer(1, 1, true)");
+      }
+    }
+
+    // =========================================================================
+    // 7. FILTERING, SEARCH & WATCHLIST INTERACTIONS
+    // =========================================================================
+    function handleSearch(val) {
+      searchQuery = val;
+      const banner = document.getElementById("watchlist-filter-banner");
+      const bannerText = document.getElementById("filter-banner-text");
+      const showcase = document.getElementById("season-showcase");
+
+      if (searchQuery.trim().length > 0) {
+        bannerText.textContent = `Filtering all 40 chapters & scripts by "${searchQuery.trim()}"`;
+        banner.classList.remove("hidden");
+        banner.classList.add("flex");
+        showcase.classList.add("hidden");
+      } else if (!watchlistOnly) {
+        banner.classList.add("hidden");
+        banner.classList.remove("flex");
+        showcase.classList.remove("hidden");
+      }
+      renderSeasonTabs();
+      renderEpisodesGrid();
+    }
+
+    function resetFilters() {
+      searchQuery = "";
+      watchlistOnly = false;
+      const input = document.getElementById("global-search-input");
+      if (input) input.value = "";
+      document.getElementById("watchlist-filter-banner").classList.add("hidden");
+      document.getElementById("watchlist-filter-banner").classList.remove("flex");
+      document.getElementById("season-showcase").classList.remove("hidden");
+      renderPosterStrip();
+      renderSeasonTabs();
+      renderSeasonShowcase();
+      renderEpisodesGrid();
+    }
+
+    function selectSeason(seasonNum) {
+      currentSeason = seasonNum;
+      watchlistOnly = false;
+      searchQuery = "";
+      const input = document.getElementById("global-search-input");
+      if (input) input.value = "";
+      document.getElementById("watchlist-filter-banner").classList.add("hidden");
+      document.getElementById("watchlist-filter-banner").classList.remove("flex");
+      document.getElementById("season-showcase").classList.remove("hidden");
+      renderPosterStrip();
+      renderSeasonTabs();
+      renderSeasonShowcase();
+      renderEpisodesGrid();
+    }
+
+    function toggleWatchlistOnly() {
+      watchlistOnly = !watchlistOnly;
+      searchQuery = "";
+      const input = document.getElementById("global-search-input");
+      if (input) input.value = "";
+      const banner = document.getElementById("watchlist-filter-banner");
+      const bannerText = document.getElementById("filter-banner-text");
+      const showcase = document.getElementById("season-showcase");
+      if (watchlistOnly) {
+        bannerText.textContent = "Showing Saved Watchlist Episodes Across All Seasons";
+        banner.classList.remove("hidden");
+        banner.classList.add("flex");
+        showcase.classList.add("hidden");
+        document.getElementById("seasons-explorer").scrollIntoView({ behavior: "smooth" });
+      } else {
+        banner.classList.add("hidden");
+        banner.classList.remove("flex");
+        showcase.classList.remove("hidden");
+      }
+      renderPosterStrip();
+      renderSeasonTabs();
+      renderEpisodesGrid();
+    }
+
+    function toggleWatched(s, p) {
+      const key = epKey(s, p);
+      if (watchedSet.has(key)) {
+        watchedSet.delete(key);
+        showToast(`Marked S${s}:Part ${p} as unwatched`);
+      } else {
+        watchedSet.add(key);
+        showToast(`Completed S${s}:Part ${p}!`);
+      }
+      saveState();
+      renderSeasonTabs();
+      renderSeasonShowcase();
+      renderEpisodesGrid();
+      syncModalButtons();
+    }
+
+    function toggleWatchlist(s, p) {
+      const key = epKey(s, p);
+      if (watchlistSet.has(key)) {
+        watchlistSet.delete(key);
+        showToast(`Removed S${s}:Part ${p} from My List`);
+      } else {
+        watchlistSet.add(key);
+        showToast(`Saved S${s}:Part ${p} to My List`);
+      }
+      saveState();
+      renderEpisodesGrid();
+      syncModalButtons();
+    }
+
+    // =========================================================================
+    // 8. FULLSCREEN CINEMA + LIVE SYNCHRONIZED SCREENPLAY MODAL
+    // =========================================================================
+    function openPlayer(seasonNum, partNum, enableScriptSync = true) {
+      stopScriptPlayback();
+      playerState.isOpen = true;
+      playerState.isTrailer = false;
+      playerState.season = seasonNum;
+      playerState.part = partNum;
+      playerState.playing = true;
+      playerState.elapsed = 0;
+      playerState.duration = 45;
+      playerState.syncScript = enableScriptSync;
+
+      const s = SAGA_DATA[seasonNum - 1];
+      const ep = s.episodes[partNum - 1];
+
+      document.getElementById("player-badge").textContent = `S${s.season} : PART ${ep.part} • ${s.title.toUpperCase()}`;
+      document.getElementById("player-title").textContent = ep.title;
+      document.getElementById("play-pause-label").textContent = "Pause";
+      document.getElementById("play-pause-icon").innerHTML = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+
+      applyModalScriptSyncLayout();
+      renderModalSyncedScript(-1);
+      syncModalButtons();
+
+      const modal = document.getElementById("player-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function openTrailer() {
+      stopScriptPlayback();
+      playerState.isOpen = true;
+      playerState.isTrailer = true;
+      playerState.season = 1;
+      playerState.part = 1;
+      playerState.playing = true;
+      playerState.elapsed = 0;
+      playerState.duration = 40;
+      playerState.syncScript = false;
+
+      document.getElementById("player-badge").textContent = "OFFICIAL SAGA TRAILER • 5 SEASONS";
+      document.getElementById("player-title").textContent = "WHITE CAVE — 40 EPIC CHAPTERS";
+      applyModalScriptSyncLayout();
+
+      const modal = document.getElementById("player-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function toggleModalScriptSync() {
+      if (playerState.isTrailer) return;
+      playerState.syncScript = !playerState.syncScript;
+      applyModalScriptSyncLayout();
+    }
+
+    function applyModalScriptSyncLayout() {
+      const scriptCol = document.getElementById("modal-script-col");
+      const canvasCol = document.getElementById("modal-canvas-col");
+      const syncBtn = document.getElementById("modal-script-sync-btn");
+      const syncLabel = document.getElementById("modal-sync-label");
+
+      if (playerState.syncScript && !playerState.isTrailer) {
+        scriptCol.classList.remove("hidden");
+        scriptCol.classList.add("flex");
+        canvasCol.classList.remove("lg:col-span-12");
+        canvasCol.classList.add("lg:col-span-7");
+        syncLabel.textContent = "Live Script: ON";
+        syncBtn.classList.remove("hidden");
+      } else {
+        scriptCol.classList.add("hidden");
+        scriptCol.classList.remove("flex");
+        canvasCol.classList.remove("lg:col-span-7");
+        canvasCol.classList.add("lg:col-span-12");
+        syncLabel.textContent = "Live Script: OFF";
+        if (playerState.isTrailer) syncBtn.classList.add("hidden");
+        else syncBtn.classList.remove("hidden");
+      }
+    }
+
+    let lastModalBeatIdx = -1;
+    function renderModalSyncedScript(activeIdx) {
+      if (activeIdx === lastModalBeatIdx && activeIdx !== -1) return;
+      lastModalBeatIdx = activeIdx;
+
+      const beats = getScriptBeats(playerState.season, playerState.part);
+      const container = document.getElementById("modal-script-scroll");
+      if (!container) return;
+
+      container.innerHTML = beats.map((b, idx) => {
+        const isCurrent = idx === activeIdx;
+        const cls = isCurrent ? "script-line-active rounded-lg p-2.5" : "p-2 rounded-lg opacity-75 hover:opacity-100";
+        if (b.type === "heading") {
+          return `<div id="modal-beat-${idx}" onclick="jumpModalToBeat(${idx})" class="${cls} cursor-pointer font-bold text-gold-light uppercase">${b.text}</div>`;
+        } else if (b.type === "character") {
+          return `
+            <div id="modal-beat-${idx}" onclick="jumpModalToBeat(${idx})" class="${cls} cursor-pointer">
+              <div class="font-bold text-tealGlow uppercase">${b.character} <span class="text-slate-400 font-normal lowercase">${b.parenthetical || ""}</span></div>
+              <p class="text-white mt-0.5">${b.dialogue}</p>
+            </div>
+          `;
+        } else {
+          return `<div id="modal-beat-${idx}" onclick="jumpModalToBeat(${idx})" class="${cls} cursor-pointer text-slate-300">${b.text}</div>`;
+        }
+      }).join("");
+
+      const activeEl = document.getElementById(`modal-beat-${activeIdx}`);
+      if (activeEl) {
+        activeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    function jumpModalToBeat(idx) {
+      const beats = getScriptBeats(playerState.season, playerState.part);
+      playerState.elapsed = (idx / beats.length) * playerState.duration + 0.1;
+      lastModalBeatIdx = -1;
+      renderModalSyncedScript(idx);
+    }
+
+    function openScriptInMainStudioFromModal() {
+      const s = playerState.season;
+      const p = playerState.part;
+      closePlayer();
+      jumpToScript(s, p);
+    }
+
+    function closePlayer() {
+      playerState.isOpen = false;
+      const modal = document.getElementById("player-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function togglePlayPause() {
+      playerState.playing = !playerState.playing;
+      document.getElementById("play-pause-label").textContent = playerState.playing ? "Pause" : "Play";
+      document.getElementById("play-pause-icon").innerHTML = playerState.playing
+        ? '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>'
+        : '<path d="M8 5v14l11-7z"/>';
+    }
+
+    function seekPlayer(event) {
+      const rect = event.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+      playerState.elapsed = ratio * playerState.duration;
+      lastModalBeatIdx = -1;
+    }
+
+    function navigateEpisode(delta) {
+      if (playerState.isTrailer) return;
+      let flatIndex = (playerState.season - 1) * 8 + (playerState.part - 1) + delta;
+      flatIndex = Math.max(0, Math.min(39, flatIndex));
+      const nextSeason = Math.floor(flatIndex / 8) + 1;
+      const nextPart = (flatIndex % 8) + 1;
+      selectSeason(nextSeason);
+      openPlayer(nextSeason, nextPart, playerState.syncScript);
+    }
+
+    function toggleWatchedFromPlayer() {
+      if (playerState.isTrailer) return;
+      toggleWatched(playerState.season, playerState.part);
+    }
+
+    function toggleWatchlistFromPlayer() {
+      if (playerState.isTrailer) return;
+      toggleWatchlist(playerState.season, playerState.part);
+    }
+
+    function syncModalButtons() {
+      const key = epKey(playerState.season, playerState.part);
+      const isWatched = watchedSet.has(key);
+      const isSaved = watchlistSet.has(key);
+
+      const wBtn = document.getElementById("modal-watched-btn");
+      const lBtn = document.getElementById("modal-watchlist-btn");
+      if (playerState.isTrailer) {
+        wBtn.classList.add("hidden");
+        lBtn.classList.add("hidden");
+      } else {
+        wBtn.classList.remove("hidden");
+        lBtn.classList.remove("hidden");
+        wBtn.textContent = isWatched ? "✓ Watched" : "✓ Mark Watched";
+        lBtn.textContent = isSaved ? "★ In My List" : "+ My List";
+      }
+
+      const flatIdx = (playerState.season - 1) * 8 + (playerState.part - 1);
+      document.getElementById("prev-ep-btn").disabled = playerState.isTrailer || flatIdx === 0;
+      document.getElementById("next-ep-btn").disabled = playerState.isTrailer || flatIdx === 39;
+    }
+
+    // =========================================================================
+    // 9. WEB AUDIO AMBIENT CAVE SYNTH SOUNDSCAPE
+    // =========================================================================
+    let audioCtx = null;
+    let ambientNodes = null;
+
+    function toggleAmbientAudio() {
+      const statusText = document.getElementById("audio-status-text");
+      if (ambientNodes) {
+        ambientNodes.gain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.3);
+        setTimeout(() => {
+          ambientNodes.osc1.stop();
+          ambientNodes.osc2.stop();
+          ambientNodes = null;
+        }, 350);
+        statusText.textContent = "Cave Synth: OFF";
+        showToast("Cavern ambient synth muted");
+        return;
+      }
+
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const filter = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+
+        osc1.type = "sine";
+        osc1.frequency.value = 110;
+        osc2.type = "triangle";
+        osc2.frequency.value = 164.81;
+
+        filter.type = "lowpass";
+        filter.frequency.value = 420;
+
+        gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 1.2);
+
+        osc1.connect(filter);
+        osc2.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc1.start();
+        osc2.start();
+        ambientNodes = { osc1, osc2, gain };
+        statusText.textContent = "Cave Synth: ON";
+        showToast("Ethereal Cavern Soundscape active");
+      } catch (err) {
+        showToast("Audio unavailable in this browser context");
+      }
+    }
+
+    // =========================================================================
+    // 10. MAIN ANIMATION LOOP (HERO & PLAYER CANVASES)
+    // =========================================================================
+    let lastFrameTime = performance.now();
+
+    function formatSeconds(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function animationLoop(now) {
+      const dt = (now - lastFrameTime) / 1000;
+      lastFrameTime = now;
+      const timeSec = now * 0.001;
+
+      const heroCanvas = document.getElementById("hero-canvas");
+      if (heroCanvas) {
+        const rect = heroCanvas.parentElement.getBoundingClientRect();
+        if (heroCanvas.width !== Math.floor(rect.width) || heroCanvas.height !== Math.floor(rect.height)) {
+          heroCanvas.width = Math.max(640, Math.floor(rect.width));
+          heroCanvas.height = Math.max(420, Math.floor(rect.height));
+        }
+        drawCaveArtwork(heroCanvas.getContext("2d"), heroCanvas.width, heroCanvas.height, currentSeason, 1, timeSec, false);
+      }
+
+      if (playerState.isOpen) {
+        const pCanvas = document.getElementById("player-canvas");
+        if (pCanvas) {
+          const rect = pCanvas.parentElement.getBoundingClientRect();
+          if (pCanvas.width !== Math.floor(rect.width) || pCanvas.height !== Math.floor(rect.height)) {
+            pCanvas.width = Math.max(480, Math.floor(rect.width));
+            pCanvas.height = Math.max(270, Math.floor(rect.height));
+          }
+
+          if (playerState.playing) {
+            playerState.elapsed += dt;
+            if (playerState.elapsed >= playerState.duration) {
+              playerState.elapsed = 0;
+              if (!playerState.isTrailer && !watchedSet.has(epKey(playerState.season, playerState.part))) {
+                watchedSet.add(epKey(playerState.season, playerState.part));
+                saveState();
+                renderSeasonTabs();
+                renderSeasonShowcase();
+                renderEpisodesGrid();
+                syncModalButtons();
+              }
+            }
+          }
+
+          const pct = (playerState.elapsed / playerState.duration) * 100;
+          document.getElementById("player-progress-bar").style.width = `${pct}%`;
+          document.getElementById("player-timer").textContent = `${formatSeconds(playerState.elapsed)} / ${formatSeconds(playerState.duration)}`;
+
+          if (playerState.isTrailer) {
+            const trailerSeason = Math.min(5, Math.floor((playerState.elapsed / playerState.duration) * 5) + 1);
+            const sObj = SAGA_DATA[trailerSeason - 1];
+            document.getElementById("player-scene-label").textContent = `SEASON ${trailerSeason} PREVIEW • ${sObj.title.toUpperCase()}`;
+            document.getElementById("player-narration").textContent = `"${sObj.synopsis}"`;
+            drawCaveArtwork(pCanvas.getContext("2d"), pCanvas.width, pCanvas.height, trailerSeason, trailerSeason, timeSec * 1.4, true);
+          } else {
+            const beats = getScriptBeats(playerState.season, playerState.part);
+            const beatIdx = Math.min(beats.length - 1, Math.floor((playerState.elapsed / playerState.duration) * beats.length));
+            const activeBeat = beats[beatIdx];
+
+            let headingText = `SEASON ${playerState.season} • PART ${playerState.part}`;
+            for (let i = beatIdx; i >= 0; i--) {
+              if (beats[i].type === "heading") {
+                headingText = beats[i].text;
+                break;
+              }
+            }
+
+            document.getElementById("player-scene-label").textContent = headingText;
+            document.getElementById("player-narration").textContent =
+              activeBeat.type === "character"
+                ? `${activeBeat.character}: "${activeBeat.dialogue}"`
+                : activeBeat.text;
+
+            if (playerState.syncScript) {
+              renderModalSyncedScript(beatIdx);
+            }
+
+            drawCaveArtwork(pCanvas.getContext("2d"), pCanvas.width, pCanvas.height, playerState.season, playerState.part + beatIdx * 0.35, timeSec * 1.25, true);
+          }
+        }
+      }
+
+      requestAnimationFrame(animationLoop);
+    }
+
+    // =========================================================================
+    // 11. INITIALIZATION ON WINDOW LOAD
+    // =========================================================================
+    window.addEventListener("resize", () => {
+      renderSeasonShowcase();
+      renderWorldMap();
+    });
+
+    window.onload = function () {
+      updateGlobalProgressUI();
+      renderPosterStrip();
+      initScriptStudioSelectors();
+      renderLiveScriptStudio();
+      renderSeasonTabs();
+      renderSeasonShowcase();
+      renderEpisodesGrid();
+      renderWorldMap();
+      renderCastLoreCards();
+      lastFrameTime = performance.now();
+      requestAnimationFrame(animationLoop);
+    };
+  </script>
+</body>
+</html>
